@@ -1,18 +1,20 @@
 {
-  "updatedAt": "2026-12-14T16:22:14.201930+00:00",
-  "streams": [
+  "updated_at": "2026-12-14 11:30 EST",
+  "is_live": false,
+  "live": {
+    "title": "",
+    "platform": "",
+    "watch_url": "",
+    "embed_url": ""
+  },
+  "vods": [
     {
-      "id": "thebat_official",
-      "name": "Robby Taggart (@TheBat_Official)",
-      "channelId": "",
-      "isLive": false,
-      "videoId": "",
-      "archives": [
-        {
-          "label": "Master Archive (Updated Dec 14 11:22)",
-          "url": "https://archive.org/details/SlobbyTaggart"
-        }
-      ]
+      "title": "Archive Robby Taggart Live 2026-12-14",
+      "date": "2026-12-14",
+      "source": "ARCHIVE.ORG",
+      "thumbnail": "",
+      "archive_url": "https://archive.org/details/YOUR_ITEM_IDENTIFIER",
+      "embed_url": "https://archive.org/embed/YOUR_ITEM_IDENTIFIER"
     }
   ]
 }

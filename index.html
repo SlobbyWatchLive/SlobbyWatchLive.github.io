@@ -6,7 +6,7 @@
   <title>SLOBBY WATCH // THE ROT CHRONICLES ARCHIVE</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
       --bg-void: #08090a;
@@ -18,50 +18,56 @@
       --toxic-glow: rgba(132, 204, 22, 0.25);
       --live-red: #ef4444;
       --live-glow: rgba(239, 68, 68, 0.35);
-      --text-main: #f4f4f5;
+      --text-primary: #f4f4f5;
       --text-muted: #a1a1aa;
       --font-display: 'Archivo Black', Impact, sans-serif;
       --font-body: 'Inter', system-ui, -apple-system, sans-serif;
       --font-mono: 'JetBrains Mono', monospace;
     }
+
     * { box-sizing: border-box; margin: 0; padding: 0; }
+
     body {
       background-color: var(--bg-void);
       background-image:
         radial-gradient(circle at 15% 0%, rgba(132, 204, 22, 0.08), transparent 40%),
-        radial-gradient(circle at 85% 10%, rgba(250, 204, 21, 0.07), transparent 45%);
-      color: var(--text-main);
+        radial-gradient(circle at 85% 15%, rgba(250, 204, 21, 0.07), transparent 45%);
+      color: var(--text-primary);
       font-family: var(--font-body);
       min-height: 100vh;
       display: flex;
       flex-direction: column;
       overflow-x: hidden;
     }
+
     body::after {
       content: "";
       position: fixed;
       inset: 0;
       pointer-events: none;
-      background: repeating-linear-gradient(to bottom, transparent 0px, transparent 3px, rgba(0, 0, 0, 0.16) 4px);
+      background: repeating-linear-gradient(to bottom, transparent 0px, transparent 3px, rgba(0, 0, 0, 0.14) 4px);
       z-index: 9999;
     }
+
     .caution-tape {
       height: 10px;
       width: 100%;
-      background: repeating-linear-gradient(-45deg, var(--hazard-yellow), var(--hazard-yellow) 14px, #111315 14px, #111315 28px);
+      background: repeating-linear-gradient(-45deg, var(--hazard-yellow) 0px, var(--hazard-yellow) 14px, #111315 14px, #111315 28px);
       border-bottom: 1px solid #000;
     }
+
     header {
       background: rgba(16, 18, 20, 0.92);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border-dim);
-      padding: 16px 24px;
+      padding: 18px 24px;
       position: sticky;
       top: 0;
       z-index: 100;
     }
+
     .header-inner {
-      max-width: 1440px;
+      max-width: 1400px;
       margin: 0 auto;
       display: flex;
       flex-wrap: wrap;
@@ -69,27 +75,33 @@
       justify-content: space-between;
       gap: 16px;
     }
+
     .brand { display: flex; align-items: center; gap: 14px; }
+
     .brand-badge {
-      width: 48px;
-      height: 48px;
-      border-radius: 10px;
+      width: 46px;
+      height: 46px;
+      border-radius: 8px;
       background: linear-gradient(135deg, var(--hazard-yellow), var(--toxic-green));
       color: #090a0b;
       display: grid;
       place-items: center;
-      font-size: 24px;
-      font-weight: 900;
+      font-family: var(--font-display);
+      font-size: 1.35rem;
       box-shadow: 0 0 20px var(--toxic-glow);
+      flex-shrink: 0;
     }
+
     .brand-title {
       font-family: var(--font-display);
-      font-size: clamp(1.25rem, 2.5vw, 1.7rem);
+      font-size: clamp(1.25rem, 2.5vw, 1.75rem);
       letter-spacing: 0.04em;
       text-transform: uppercase;
       line-height: 1.1;
     }
+
     .brand-title span { color: var(--hazard-yellow); }
+
     .brand-sub {
       font-family: var(--font-mono);
       font-size: 0.75rem;
@@ -97,7 +109,9 @@
       margin-top: 3px;
       letter-spacing: 0.05em;
     }
+
     .header-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+
     .sync-pill {
       font-family: var(--font-mono);
       font-size: 0.75rem;
@@ -110,6 +124,551 @@
       align-items: center;
       gap: 8px;
     }
+
     .sync-dot {
       width: 8px;
       height: 8px;
+      border-radius: 50%;
+      background: var(--toxic-green);
+      box-shadow: 0 0 8px var(--toxic-green);
+    }
+
+    .btn {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 9px 14px;
+      border-radius: 6px;
+      border: 1px solid var(--border-dim);
+      background: var(--bg-elevated);
+      color: var(--text-primary);
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.15s ease;
+    }
+
+    .btn:hover {
+      border-color: var(--hazard-yellow);
+      color: var(--hazard-yellow);
+    }
+
+    .btn-primary {
+      background: var(--hazard-yellow);
+      color: #090a0b;
+      border-color: var(--hazard-yellow);
+    }
+
+    .btn-primary:hover {
+      background: #fde047;
+      color: #090a0b;
+    }
+
+    main {
+      max-width: 1400px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 28px 24px 60px;
+      flex: 1;
+    }
+
+    .status-banner {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-dim);
+      border-left: 5px solid var(--toxic-green);
+      border-radius: 10px;
+      padding: 22px 24px;
+      margin-bottom: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+    }
+
+    .status-banner.is-live {
+      border-left-color: var(--live-red);
+      box-shadow: 0 0 35px var(--live-glow);
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 5px 10px;
+      border-radius: 4px;
+      background: rgba(132, 204, 22, 0.15);
+      color: var(--toxic-green);
+      margin-bottom: 10px;
+    }
+
+    .status-banner.is-live .status-badge {
+      background: rgba(239, 68, 68, 0.2);
+      color: var(--live-red);
+    }
+
+    .pulse-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: currentColor;
+      animation: pulse 1.4s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.8); }
+    }
+
+    .status-headline {
+      font-size: 1.35rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .status-detail {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+    }
+
+    .live-player-wrap {
+      display: none;
+      margin-bottom: 32px;
+      background: var(--bg-panel);
+      border: 1px solid var(--live-red);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 0 30px var(--live-glow);
+    }
+
+    .live-player-wrap.active { display: block; }
+
+    .live-player-header {
+      padding: 12px 18px;
+      background: rgba(239, 68, 68, 0.14);
+      border-bottom: 1px solid var(--border-dim);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--live-red);
+      font-weight: 700;
+    }
+
+    .aspect-16-9 {
+      position: relative;
+      width: 100%;
+      padding-top: 56.25%;
+      background: #000;
+    }
+
+    .aspect-16-9 iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .section-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--hazard-yellow);
+    }
+
+    .search-input {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-dim);
+      color: var(--text-primary);
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      padding: 9px 14px;
+      border-radius: 6px;
+      width: min(100%, 320px);
+      outline: none;
+    }
+
+    .search-input:focus { border-color: var(--hazard-yellow); }
+
+    .vod-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 20px;
+    }
+
+    .vod-card {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-dim);
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.16s ease, border-color 0.16s ease;
+    }
+
+    .vod-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--hazard-yellow);
+    }
+
+    .vod-thumb {
+      position: relative;
+      padding-top: 56.25%;
+      background: #0d0f12;
+      overflow: hidden;
+    }
+
+    .vod-thumb img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .vod-tag {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(8, 9, 10, 0.88);
+      border: 1px solid var(--border-dim);
+      color: var(--hazard-yellow);
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 4px;
+      text-transform: uppercase;
+    }
+
+    .vod-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 10px;
+    }
+
+    .vod-date {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--toxic-green);
+    }
+
+    .vod-title {
+      font-size: 1rem;
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--text-primary);
+    }
+
+    .vod-actions {
+      margin-top: auto;
+      padding-top: 10px;
+      display: flex;
+      gap: 8px;
+    }
+
+    .vod-actions .btn {
+      flex: 1;
+      text-align: center;
+      font-size: 0.72rem;
+      padding: 8px 10px;
+    }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 48px 20px;
+      background: var(--bg-panel);
+      border: 1px dashed var(--border-dim);
+      border-radius: 10px;
+      color: var(--text-muted);
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+    }
+
+    /* Modal Player */
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.86);
+      z-index: 1000;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal.open { display: flex; }
+
+    .modal-box {
+      width: min(100%, 1040px);
+      background: var(--bg-panel);
+      border: 1px solid var(--hazard-yellow);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .modal-head {
+      padding: 12px 18px;
+      background: var(--bg-elevated);
+      border-bottom: 1px solid var(--border-dim);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .modal-title {
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--hazard-yellow);
+    }
+
+    footer {
+      border-top: 1px solid var(--border-dim);
+      background: var(--bg-panel);
+      padding: 18px 24px;
+      text-align: center;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="caution-tape"></div>
+
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-badge">SW</div>
+        <div>
+          <div class="brand-title">SLOBBY <span>WATCH</span></div>
+          <div class="brand-sub">// THE ROT CHRONICLES AUTOMATED ARCHIVE</div>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <div class="sync-pill">
+          <span class="sync-dot"></span>
+          <span id="last-updated">SYNCING FEED...</span>
+        </div>
+        <a class="btn btn-primary" href="https://youtube.com/@the_rot_chronicles" target="_blank" rel="noopener">
+          YouTube Channel
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="status-banner" class="status-banner">
+      <div>
+        <div class="status-badge">
+          <span class="pulse-dot"></span>
+          <span id="status-label">CHECKING SIGNAL</span>
+        </div>
+        <div id="status-headline" class="status-headline">Connecting to SlobbyBot Telemetry...</div>
+        <div id="status-detail" class="status-detail">Fetching live stream status and latest Internet Archive mirrors.</div>
+      </div>
+      <div id="live-cta"></div>
+    </section>
+
+    <section id="live-player-wrap" class="live-player-wrap">
+      <div class="live-player-header">
+        <span>● LIVE BROADCAST FEED</span>
+        <span id="live-stream-title">ACTIVE STREAM</span>
+      </div>
+      <div class="aspect-16-9">
+        <iframe id="live-iframe" allowfullscreen allow="autoplay; encrypted-media"></iframe>
+      </div>
+    </section>
+
+    <div class="section-bar">
+      <h2 class="section-title">Archived Streams &amp; VODs</h2>
+      <input id="search-box" class="search-input" type="search" placeholder="Filter archive by title or date..." />
+    </div>
+
+    <section id="vod-grid" class="vod-grid">
+      <div class="empty-state">Loading archive index...</div>
+    </section>
+  </main>
+
+  <div id="player-modal" class="modal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-head">
+        <div id="modal-title" class="modal-title">ARCHIVE PLAYBACK</div>
+        <button id="close-modal" class="btn" type="button">Close [ESC]</button>
+      </div>
+      <div class="aspect-16-9">
+        <iframe id="modal-iframe" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    SLOBBY WATCH // MIRRORED AUTOMATICALLY BY SLOBBYBOT • HOSTED ON GITHUB PAGES
+  </footer>
+
+  <script>
+    let allVods = [];
+
+    function escapeHtml(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function openEmbed(title, embedUrl) {
+      const modal = document.getElementById('player-modal');
+      document.getElementById('modal-title').textContent = title || 'ARCHIVE PLAYBACK';
+      document.getElementById('modal-iframe').src = embedUrl;
+      modal.classList.add('open');
+    }
+
+    function closeEmbed() {
+      const modal = document.getElementById('player-modal');
+      modal.classList.remove('open');
+      document.getElementById('modal-iframe').src = '';
+    }
+
+    document.getElementById('close-modal').addEventListener('click', closeEmbed);
+    document.getElementById('player-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'player-modal') closeEmbed();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeEmbed();
+    });
+
+    function renderVods(list) {
+      const grid = document.getElementById('vod-grid');
+      if (!list.length) {
+        grid.innerHTML = '<div class="empty-state">No archived VODs matched your filter.</div>';
+        return;
+      }
+
+      grid.innerHTML = list.map((vod, idx) => {
+        const title = escapeHtml(vod.title || 'Untitled Broadcast');
+        const date = escapeHtml(vod.date || 'Date Unknown');
+        const platform = escapeHtml(vod.source || 'ARCHIVE.ORG');
+        const thumb = escapeHtml(vod.thumbnail || '');
+        const archiveUrl = escapeHtml(vod.archive_url || vod.url || '#');
+        const embedUrl = escapeHtml(vod.embed_url || '');
+
+        return `
+          <article class="vod-card">
+            <div class="vod-thumb">
+              ${thumb ? `<img src="${thumb}" alt="${title}" loading="lazy" />` : ''}
+              <span class="vod-tag">${platform}</span>
+            </div>
+            <div class="vod-body">
+              <div class="vod-date">${date}</div>
+              <h3 class="vod-title">${title}</h3>
+              <div class="vod-actions">
+                ${embedUrl ? `<button class="btn btn-primary" type="button" data-idx="${idx}">Watch Embed</button>` : ''}
+                <a class="btn" href="${archiveUrl}" target="_blank" rel="noopener">Open Source</a>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      grid.querySelectorAll('button[data-idx]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const item = list[Number(btn.dataset.idx)];
+          if (item && item.embed_url) openEmbed(item.title, item.embed_url);
+        });
+      });
+    }
+
+    document.getElementById('search-box').addEventListener('input', (e) => {
+      const q = e.target.value.trim().toLowerCase();
+      if (!q) {
+        renderVods(allVods);
+        return;
+      }
+      renderVods(allVods.filter((v) =>
+        (v.title || '').toLowerCase().includes(q) ||
+        (v.date || '').toLowerCase().includes(q)
+      ));
+    });
+
+    async function loadTelemetry() {
+      try {
+        const res = await fetch(`./status.json?t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+
+        document.getElementById('last-updated').textContent =
+          `UPDATED: ${data.updated_at || 'JUST NOW'}`;
+
+        const banner = document.getElementById('status-banner');
+        const label = document.getElementById('status-label');
+        const headline = document.getElementById('status-headline');
+        const detail = document.getElementById('status-detail');
+        const liveCta = document.getElementById('live-cta');
+        const playerWrap = document.getElementById('live-player-wrap');
+
+        if (data.is_live && data.live) {
+          banner.classList.add('is-live');
+          label.textContent = 'LIVE NOW';
+          headline.textContent = data.live.title || 'Target is Currently Streaming Live';
+          detail.textContent = data.live.platform
+            ? `Active signal detected on ${data.live.platform}. Mirroring in progress.`
+            : 'Active live stream detected.';
+
+          if (data.live.watch_url) {
+            liveCta.innerHTML = `<a class="btn btn-primary" href="${escapeHtml(data.live.watch_url)}" target="_blank" rel="noopener">Open Stream</a>`;
+          }
+          if (data.live.embed_url) {
+            playerWrap.classList.add('active');
+            document.getElementById('live-stream-title').textContent = data.live.title || 'ACTIVE STREAM';
+            document.getElementById('live-iframe').src = data.live.embed_url;
+          }
+        } else {
+          banner.classList.remove('is-live');
+          label.textContent = 'OFFLINE // STANDBY';
+          headline.textContent = 'No Active Livestream Detected';
+          detail.textContent = 'SlobbyBot is monitoring for new broadcasts. Browse archived VODs below.';
+          liveCta.innerHTML = '';
+          playerWrap.classList.remove('active');
+        }
+
+        allVods = Array.isArray(data.vods) ? data.vods : [];
+        renderVods(allVods);
+      } catch (err) {
+        document.getElementById('status-label').textContent = 'TELEMETRY ERROR';
+        document.getElementById('status-headline').textContent = 'Could not load status.json';
+        document.getElementById('status-detail').textContent = err.message;
+        document.getElementById('vod-grid').innerHTML =
+          '<div class="empty-state">Failed to load archive data. Check status.json formatting.</div>';
+      }
+    }
+
+    loadTelemetry();
+  </script>
+</body>
+</html>
