@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-14T15:03:33.808332+00:00",
+  "updatedAt": "2026-12-14T14:51:50.174840+00:00",
   "streams": [
     {
       "id": "thebat_official",
       "name": "Robby Taggart (@TheBat_Official)",
       "channelId": "",
-      "isLive": true,
-      "videoId": "_cjC5BJtjhU",
+      "isLive": false,
+      "videoId": "",
       "archives": [
         {
-          "label": "Master Archive (Updated Dec 14 10:03)",
+          "label": "Master Archive (Updated Dec 14 09:51)",
           "url": "https://archive.org/details/SlobbyTaggart"
         }
       ]
