@@ -1,18 +1,13 @@
 {
-  "updatedAt": "2026-12-14T16:52:19.998002+00:00",
-  "streams": [
-    {
-      "id": "thebat_official",
-      "name": "Robby Taggart (@TheBat_Official)",
-      "channelId": "",
-      "isLive": false,
-      "videoId": "",
-      "archives": [
-        {
-          "label": "Master Archive (Updated Dec 14 11:52)",
-          "url": "https://archive.org/details/SlobbyTaggart"
-        }
-      ]
-    }
-  ]
+  "updated_at": "2026-12-14 11:53:39 Eastern Standard Time",
+  "last_check_status": "CHECKED // OFFLINE",
+  "is_live": false,
+  "live": {
+    "title": "",
+    "platform": "",
+    "watch_url": "",
+    "embed_url": "",
+    "chat_url": ""
+  },
+  "vods": []
 }
