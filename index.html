@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Slobby Watch Live</title>
+  <style>
+    :root {
+      --bg: #0b0d10;
+      --card: #14181f;
+      --border: #262c36;
+      --text: #f0f3f6;
+      --muted: #8b949e;
+      --live: #ff3b30;
+      --offline: #484f58;
+      --accent: #3b82f6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 1.5rem;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+    header {
+      max-width: 1600px;
+      margin: 0 auto 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1rem;
+    }
+    h1 { margin: 0; font-size: 1.5rem; letter-spacing: 0.5px; }
+    .meta { color: var(--muted); font-size: 0.85rem; }
+    .grid {
+      max-width: 1600px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(680px, 1fr));
+      gap: 1.5rem;
+    }
+    @media (max-width: 740px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .card.is-live { border-color: rgba(255, 59, 48, 0.5); }
+    .card-header {
+      padding: 0.85rem 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #101318;
+      border-bottom: 1px solid var(--border);
+    }
+    .title-group { display: flex; align-items: center; gap: 0.65rem; }
+    .badge {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+    }
+    .badge.live {
+      background: var(--live);
+      color: #fff;
+      box-shadow: 0 0 10px rgba(255, 59, 48, 0.6);
+      animation: pulse 1.8s infinite;
+    }
+    .badge.offline { background: var(--offline); color: #d0d7de; }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.65; }
+    }
+    .controls button {
+      background: #21262d;
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 0.35rem 0.7rem;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.8rem;
+    }
+    .controls button:hover { background: #30363d; }
+    .embed-split {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      background: #000;
+      min-height: 360px;
+    }
+    .embed-split.no-chat { grid-template-columns: 1fr; }
+    .embed-split.no-chat .chat-frame { display: none; }
+    @media (max-width: 900px) {
+      .embed-split { grid-template-columns: 1fr; }
+      .chat-frame { height: 320px; }
+    }
+    iframe { width: 100%; height: 100%; min-height: 360px; border: none; }
+    .archive-bar {
+      padding: 0.75rem 1rem;
+      background: #101318;
+      border-top: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      align-items: center;
+    }
+    .archive-bar a {
+      color: var(--accent);
+      text-decoration: none;
+      background: rgba(59, 130, 246, 0.12);
+      padding: 0.2rem 0.5rem;
+      border-radius: 4px;
+    }
+    .archive-bar a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SLOBBY WATCH LIVE</h1>
+    <div class="meta" id="last-updated">Syncing stream status...</div>
+  </header>
+
+  <main class="grid" id="stream-grid"></main>
+
+  <script>
+    // Fallback config if status.json hasn't been pushed yet
+    const DEFAULT_STREAMS = [
+      {
+        id: "streamer_1",
+        name: "Channel 1",
+        channelId: "YOUR_YOUTUBE_CHANNEL_ID_1",
+        isLive: false,
+        videoId: "",
+        archives: []
+      }
+    ];
+
+    const DOMAIN = window.location.hostname || "slobbywatchlive.github.io";
+    const hiddenChats = new Set();
+
+    function toggleChat(id) {
+      if (hiddenChats.has(id)) hiddenChats.delete(id);
+      else hiddenChats.add(id);
+      const el = document.getElementById(`split-${id}`);
+      if (el) el.classList.toggle("no-chat", hiddenChats.has(id));
+    }
+
+    function renderStreams(streams) {
+      const grid = document.getElementById("stream-grid");
+      grid.innerHTML = streams.map(s => {
+        const videoSrc = s.videoId
+          ? `https://www.youtube.com/embed/${s.videoId}?autoplay=0`
+          : `https://www.youtube.com/embed/live_stream?channel=${s.channelId}`;
+
+        // YouTube live chat embed requires an active videoId + embed_domain
+        const chatSrc = s.videoId
+          ? `https://www.youtube.com/live_chat?v=${s.videoId}&embed_domain=${DOMAIN}`
+          : "";
+
+        const archiveLinks = (s.archives && s.archives.length)
+          ? s.archives.slice(0, 3).map(a => `<a href="${a.url}" target="_blank" rel="noopener">${a.label}</a>`).join("")
+          : `<span>No Archive.org VODs yet</span>`;
+
+        return `
+          <section class="card ${s.isLive ? "is-live" : ""}">
+            <div class="card-header">
+              <div class="title-group">
+                <span class="badge ${s.isLive ? "live" : "offline"}">${s.isLive ? "LIVE" : "OFFLINE"}</span>
+                <strong>${s.name}</strong>
+              </div>
+              <div class="controls">
+                ${s.videoId ? `<button onclick="toggleChat('${s.id}')">Toggle Chat</button>` : ""}
+              </div>
+            </div>
+            <div class="embed-split ${(!s.videoId || hiddenChats.has(s.id)) ? "no-chat" : ""}" id="split-${s.id}">
+              <iframe src="${videoSrc}" allowfullscreen></iframe>
+              ${s.videoId ? `<iframe class="chat-frame" src="${chatSrc}"></iframe>` : ""}
+            </div>
+            <div class="archive-bar">
+              <strong>Backups:</strong> ${archiveLinks}
+            </div>
+          </section>
+        `;
+      }).join("");
+    }
+
+    async function fetchStatus() {
+      try {
+        const res = await fetch(`./status.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error("No status.json yet");
+        const data = await res.json();
+        renderStreams(data.streams || DEFAULT_STREAMS);
+        document.getElementById("last-updated").textContent =
+          `Last updated: ${new Date(data.updatedAt).toLocaleTimeString()}`;
+      } catch (err) {
+        renderStreams(DEFAULT_STREAMS);
+        document.getElementById("last-updated").textContent = "Waiting for local bot sync (status.json)...";
+      }
+    }
+
+    fetchStatus();
+    setInterval(fetchStatus, 30000);
+  </script>
+</body>
+</html>
