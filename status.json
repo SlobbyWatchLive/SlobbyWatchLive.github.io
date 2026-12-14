@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T13:35:00.037321+00:00",
+  "updatedAt": "2026-12-14T13:39:51.316919+00:00",
   "streams": [
     {
       "id": "thebat_official",
@@ -7,7 +7,12 @@
       "channelId": "",
       "isLive": false,
       "videoId": "",
-      "archives": []
+      "archives": [
+        {
+          "label": "Master Archive (SlobbyTaggart)",
+          "url": "https://archive.org/details/SlobbyTaggart"
+        }
+      ]
     }
   ]
 }
