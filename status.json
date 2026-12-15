@@ -1,8 +1,14 @@
 {
-  "updated_at": "2026-12-15 22:24 UTC",
-  "last_check_status": "OFFLINE",
-  "is_live": false,
-  "live": null,
+  "updated_at": "2026-12-15 22:25 UTC",
+  "last_check_status": "LIVE",
+  "is_live": true,
+  "live": {
+    "video_id": "46H9dBmrZP8",
+    "title": "Robby Taggart is live 2026-12-15 17:25",
+    "watch_url": "https://www.youtube.com/watch?v=46H9dBmrZP8",
+    "embed_url": "https://www.youtube.com/embed/46H9dBmrZP8?autoplay=1",
+    "chat_url": "https://www.youtube.com/live_chat?v=46H9dBmrZP8&embed_domain=slobbywatchlive.github.io"
+  },
   "vods": [
     {
       "title": "live_20261215_174954_l-6qys3V1gk",
