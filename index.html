@@ -303,15 +303,6 @@
       background: #090612;
     }
 
-    .archive-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-      margin-bottom: 14px;
-    }
-
     .vod-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
@@ -370,13 +361,29 @@
           <span id="last-checked">LAST CHECK: WAITING...</span>
         </div>
         <a
-          id="header-archive-btn"
+          id="archive-btn"
           class="btn btn-primary"
           href="https://archive.org/details/SlobbyTaggart"
           target="_blank"
           rel="noopener noreferrer"
         >
           Archive
+        </a>
+        <a
+          class="btn"
+          href="https://www.paypal.com/ncp/payment/56HVKW5MZCCE2"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          PayPal
+        </a>
+        <a
+          class="btn btn-primary"
+          href="https://www.youtube.com/@The_Rot_Chronicles"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Subscribe to The Rot Chronicles
         </a>
       </div>
     </div>
@@ -425,31 +432,11 @@
         Stream Offline
       </div>
       <p style="color:var(--text-muted);max-width:540px;">
-        Catch up on archived live streams, shorts, and long-form uploads in the Internet Archive.
+        Stream is currently offline. Check back when live or browse the archive below.
       </p>
-      <a
-        id="offline-archive-btn"
-        class="btn btn-primary"
-        href="https://archive.org/details/SlobbyTaggart"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Archive
-      </a>
     </section>
 
-    <div class="archive-head">
-      <h2 style="font-family:var(--font-display);color:var(--cyber-cyan);font-size:1.15rem;text-transform:uppercase;">Archive</h2>
-      <a
-        id="section-archive-btn"
-        class="btn btn-primary"
-        href="https://archive.org/details/SlobbyTaggart"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Archive
-      </a>
-    </div>
+    <h2 style="font-family:var(--font-display);color:var(--cyber-cyan);font-size:1.15rem;text-transform:uppercase;">Archived VODs</h2>
     <section id="vod-grid" class="vod-grid"></section>
   </main>
 
@@ -466,19 +453,6 @@
         .replace(/</g, '&lt;')
         .replace(/>/g, '&gt;')
         .replace(/"/g, '&quot;');
-    }
-
-    function resolveArchiveUrl(item, fallbackUrl) {
-      if (item?.archive_url && /^https?:\/\//i.test(item.archive_url)) {
-        return item.archive_url;
-      }
-      if (item?.identifier) {
-        return `https://archive.org/details/${encodeURIComponent(item.identifier)}`;
-      }
-      if (item?.url && /^https?:\/\//i.test(item.url)) {
-        return item.url;
-      }
-      return fallbackUrl || DEFAULT_ARCHIVE_URL;
     }
 
     document.getElementById('fullscreen-btn').addEventListener('click', () => {
@@ -499,9 +473,7 @@
         const archiveRoot = (data.archive_url && /^https?:\/\//i.test(data.archive_url))
           ? data.archive_url
           : DEFAULT_ARCHIVE_URL;
-        document.getElementById('header-archive-btn').href = archiveRoot;
-        document.getElementById('offline-archive-btn').href = archiveRoot;
-        document.getElementById('section-archive-btn').href = archiveRoot;
+        document.getElementById('archive-btn').href = archiveRoot;
 
         const isLive = Boolean(data.is_live);
         const checkedAt = data.updated_at || 'UNKNOWN';
@@ -546,29 +518,20 @@
           offlineBox.classList.remove('hidden');
           document.getElementById('live-iframe').src = '';
           document.getElementById('chat-iframe').src = '';
-          liveCta.innerHTML = `<a class="btn btn-primary" href="${esc(archiveRoot)}" target="_blank" rel="noopener noreferrer">Archive</a>`;
+          liveCta.innerHTML = '';
         }
 
         const vods = Array.isArray(data.vods) ? data.vods : [];
         const grid = document.getElementById('vod-grid');
         if (!vods.length) {
-          grid.innerHTML = `
-            <div class="vod-card">
-              <div class="vod-title">No archived VODs listed yet.</div>
-              <a class="btn btn-primary" href="${esc(archiveRoot)}" target="_blank" rel="noopener noreferrer" style="margin-top:auto;text-align:center;">Archive</a>
-            </div>
-          `;
+          grid.innerHTML = '<div class="vod-card"><div class="vod-title">No archived VODs listed yet.</div></div>';
         } else {
-          grid.innerHTML = vods.map((v) => {
-            const href = resolveArchiveUrl(v, archiveRoot);
-            return `
-              <article class="vod-card">
-                <div class="vod-date">${esc(v.date || '')}</div>
-                <div class="vod-title">${esc(v.title || 'Untitled')}</div>
-                <a class="btn btn-primary" href="${esc(href)}" target="_blank" rel="noopener noreferrer" style="margin-top:auto;text-align:center;">Archive</a>
-              </article>
-            `;
-          }).join('');
+          grid.innerHTML = vods.map((v) => `
+            <article class="vod-card">
+              <div class="vod-date">${esc(v.date || '')}</div>
+              <div class="vod-title">${esc(v.title || 'Untitled')}</div>
+            </article>
+          `).join('');
         }
       } catch (e) {
         document.getElementById('status-label').textContent = 'OFFLINE';
