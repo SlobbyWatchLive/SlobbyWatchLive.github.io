@@ -27,7 +27,7 @@
       --font-mono: 'JetBrains Mono', monospace;
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
       background-color: var(--bg-void);
@@ -181,6 +181,16 @@
       color: #ffffff;
     }
 
+    .btn-archive {
+      border-color: var(--cyber-cyan);
+      color: var(--cyber-cyan);
+    }
+
+    .btn-archive:hover {
+      background: rgba(34, 211, 238, 0.14);
+      color: #ffffff;
+    }
+
     main {
       max-width: 1500px;
       width: 100%;
@@ -303,6 +313,42 @@
       background: #090612;
     }
 
+    .archive-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-btn {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 6px 12px;
+      border-radius: 6px;
+      border: 1px solid var(--border-dim);
+      background: var(--bg-elevated);
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      border-color: var(--cyber-cyan);
+      color: var(--cyber-cyan);
+      box-shadow: 0 0 12px rgba(34, 211, 238, 0.2);
+    }
+
     .vod-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
@@ -320,8 +366,27 @@
       gap: 8px;
     }
 
+    .vod-meta-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
     .vod-title { font-weight: 700; font-size: 1rem; }
     .vod-date { font-family: var(--font-mono); font-size: 0.75rem; color: var(--cyber-cyan); }
+
+    .vod-tag {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 2px 7px;
+      border-radius: 4px;
+      background: rgba(139, 61, 255, 0.22);
+      color: var(--text-primary);
+      border: 1px solid var(--robbie-purple);
+    }
 
     footer {
       border-top: 1px solid var(--border-dim);
@@ -331,6 +396,15 @@
       font-family: var(--font-mono);
       font-size: 0.75rem;
       color: var(--text-muted);
+    }
+
+    footer a {
+      color: var(--cyber-cyan);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
     }
   </style>
 </head>
@@ -360,6 +434,15 @@
           <span id="sync-dot" class="sync-dot"></span>
           <span id="last-checked">LAST CHECK: WAITING...</span>
         </div>
+        <a
+          id="header-archive-link"
+          class="btn btn-archive"
+          href="https://archive.org/details/SlobbyTaggart"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Internet Archive
+        </a>
         <a class="btn btn-primary" href="https://www.youtube.com/@The_Rot_Chronicles" target="_blank" rel="noopener">Subscribe to the The_Rot_Chronicles on Youtube</a>
       </div>
     </div>
@@ -408,22 +491,47 @@
         Subscribe to the The_Rot_Chronicles on Youtube
       </div>
       <p style="color:var(--text-muted);max-width:540px;">
-        Stream is currently offline. Subscribe to the The_Rot_Chronicles on Youtube for updates and archives.
+        Stream is currently offline. Grab all archived live streams, shorts, and long-form videos on the Internet Archive or subscribe to The_Rot_Chronicles on YouTube.
       </p>
-      <a class="btn btn-primary" href="https://www.youtube.com/@The_Rot_Chronicles" target="_blank" rel="noopener">
-        Subscribe to the The_Rot_Chronicles on Youtube
-      </a>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;">
+        <a
+          id="offline-archive-link"
+          class="btn btn-archive"
+          href="https://archive.org/details/SlobbyTaggart"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Open Internet Archive
+        </a>
+        <a class="btn btn-primary" href="https://www.youtube.com/@The_Rot_Chronicles" target="_blank" rel="noopener">
+          Subscribe to the The_Rot_Chronicles on Youtube
+        </a>
+      </div>
     </section>
 
-    <h2 style="font-family:var(--font-display);color:var(--cyber-cyan);font-size:1.15rem;text-transform:uppercase;">Archived VODs</h2>
+    <div class="archive-toolbar">
+      <h2 style="font-family:var(--font-display);color:var(--cyber-cyan);font-size:1.15rem;text-transform:uppercase;">
+        Internet Archive // Live, Shorts &amp; Long-Form
+      </h2>
+      <div class="filter-row" role="group" aria-label="Filter archive items by video type">
+        <button class="filter-btn active" type="button" data-filter="all">All</button>
+        <button class="filter-btn" type="button" data-filter="live">Live</button>
+        <button class="filter-btn" type="button" data-filter="short">Shorts</button>
+        <button class="filter-btn" type="button" data-filter="long-form">Long-Form</button>
+      </div>
+    </div>
     <section id="vod-grid" class="vod-grid"></section>
   </main>
 
   <footer>
-    SLOBBY WATCH // @THE_ROT_CHRONICLES
+    SLOBBY WATCH // <a id="footer-archive-link" href="https://archive.org/details/SlobbyTaggart" target="_blank" rel="noopener noreferrer">INTERNET ARCHIVE</a> // @THE_ROT_CHRONICLES
   </footer>
 
   <script>
+    const DEFAULT_ARCHIVE_URL = 'https://archive.org/details/SlobbyTaggart';
+    let cachedVods = [];
+    let activeFilter = 'all';
+
     function esc(v) {
       return String(v ?? '')
         .replace(/&/g, '&amp;')
@@ -431,6 +539,79 @@
         .replace(/>/g, '&gt;')
         .replace(/"/g, '&quot;');
     }
+
+    function normalizeType(v) {
+      const raw = String(v?.type || v?.format || v?.kind || '').toLowerCase().trim();
+      if (raw.includes('live')) return 'live';
+      if (raw.includes('short')) return 'short';
+      if (raw.includes('long')) return 'long-form';
+      return 'long-form';
+    }
+
+    function resolveArchiveUrl(item) {
+      if (item?.archive_url && /^https?:\/\//i.test(item.archive_url)) {
+        return item.archive_url;
+      }
+      if (item?.identifier) {
+        return `https://archive.org/details/${encodeURIComponent(item.identifier)}`;
+      }
+      if (item?.url && /^https?:\/\//i.test(item.url)) {
+        return item.url;
+      }
+      return DEFAULT_ARCHIVE_URL;
+    }
+
+    function applyArchiveRootUrl(url) {
+      const target = (url && /^https?:\/\//i.test(url)) ? url : DEFAULT_ARCHIVE_URL;
+      document.getElementById('header-archive-link').href = target;
+      document.getElementById('offline-archive-link').href = target;
+      document.getElementById('footer-archive-link').href = target;
+    }
+
+    function renderVods() {
+      const grid = document.getElementById('vod-grid');
+      const filtered = activeFilter === 'all'
+        ? cachedVods
+        : cachedVods.filter((v) => normalizeType(v) === activeFilter);
+
+      if (!filtered.length) {
+        grid.innerHTML = `
+          <div class="vod-card">
+            <div class="vod-title">No archived videos in this view yet.</div>
+            <a class="btn btn-archive" href="${esc(document.getElementById('header-archive-link').href)}" target="_blank" rel="noopener noreferrer" style="margin-top:auto;text-align:center;">
+              Browse Internet Archive
+            </a>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map((v) => {
+        const type = normalizeType(v);
+        const archiveHref = resolveArchiveUrl(v);
+        return `
+          <article class="vod-card">
+            <div class="vod-meta-top">
+              <div class="vod-date">${esc(v.date || '')}</div>
+              <span class="vod-tag">${esc(type)}</span>
+            </div>
+            <div class="vod-title">${esc(v.title || 'Untitled')}</div>
+            <a class="btn btn-archive" href="${esc(archiveHref)}" target="_blank" rel="noopener noreferrer" style="margin-top:auto;text-align:center;">
+              Open on Internet Archive
+            </a>
+          </article>
+        `;
+      }).join('');
+    }
+
+    document.querySelectorAll('.filter-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeFilter = btn.dataset.filter;
+        renderVods();
+      });
+    });
 
     document.getElementById('fullscreen-btn').addEventListener('click', () => {
       const container = document.getElementById('player-container');
@@ -446,6 +627,8 @@
         const res = await fetch(`./status.json?t=${Date.now()}`, { cache: 'no-store' });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
+
+        applyArchiveRootUrl(data.archive_url || data.archive_collection_url);
 
         const isLive = Boolean(data.is_live);
         const checkedAt = data.updated_at || 'UNKNOWN';
@@ -493,23 +676,13 @@
           liveCta.innerHTML = `<a class="btn btn-primary" href="https://www.youtube.com/@The_Rot_Chronicles" target="_blank" rel="noopener">Subscribe to the The_Rot_Chronicles on Youtube</a>`;
         }
 
-        const vods = Array.isArray(data.vods) ? data.vods : [];
-        const grid = document.getElementById('vod-grid');
-        if (!vods.length) {
-          grid.innerHTML = '<div class="vod-card"><div class="vod-title">No archived VODs listed yet.</div></div>';
-        } else {
-          grid.innerHTML = vods.map((v) => `
-            <article class="vod-card">
-              <div class="vod-date">${esc(v.date || '')}</div>
-              <div class="vod-title">${esc(v.title || 'Untitled')}</div>
-              ${(v.archive_url || v.url) ? `<a class="btn" href="${esc(v.archive_url || v.url)}" target="_blank" rel="noopener" style="margin-top:auto;text-align:center;">Open Archive</a>` : ''}
-            </article>
-          `).join('');
-        }
+        cachedVods = Array.isArray(data.vods) ? data.vods : [];
+        renderVods();
       } catch (e) {
         document.getElementById('status-label').textContent = 'OFFLINE';
         document.getElementById('status-headline').textContent = 'Subscribe to the The_Rot_Chronicles on Youtube';
         document.getElementById('status-detail').textContent = e.message;
+        renderVods();
       }
     }
 
