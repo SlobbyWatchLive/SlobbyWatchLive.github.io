@@ -1,14 +1,13 @@
 {
-  "updated_at": "2026-12-16 14:14:07 Eastern Standard Time",
-  "last_check_status": "CHECKED // LIVE",
+  "updated_at": "2026-12-16 19:14 UTC",
+  "last_check_status": "LIVE",
   "is_live": true,
   "live": {
-    "title": "Robby Taggart Live Stream",
-    "platform": "YouTube",
+    "video_id": "kzth4LI3Tf4",
+    "title": "Robby Taggart is live all non supporters and haters are to be removed #live 2026-12-16 14:14",
     "watch_url": "https://www.youtube.com/watch?v=kzth4LI3Tf4",
     "embed_url": "https://www.youtube.com/embed/kzth4LI3Tf4?autoplay=1",
-    "chat_url": "https://www.youtube.com/live_chat?v=kzth4LI3Tf4&embed_domain=slobbywatchlive.github.io",
-    "stream_url": ""
+    "chat_url": "https://www.youtube.com/live_chat?v=kzth4LI3Tf4&embed_domain=slobbywatchlive.github.io"
   },
   "vods": [
     {
@@ -147,5 +146,6 @@
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_025438_JQVjk0ZyOPk.mp4"
     }
-  ]
+  ],
+  "archive_url": "https://archive.org/details/SlobbyTaggart"
 }
