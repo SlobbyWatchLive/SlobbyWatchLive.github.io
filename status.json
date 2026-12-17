@@ -1,8 +1,14 @@
 {
-  "updated_at": "2026-12-17 21:22 UTC",
-  "last_check_status": "OFFLINE",
+  "updated_at": "2026-12-17 16:32:45 Eastern Standard Time",
+  "last_check_status": "CHECKED // OFFLINE",
   "is_live": false,
-  "live": null,
-  "vods": [],
-  "archive_url": "https://archive.org/details/SlobbyTaggart"
+  "live": {
+    "title": "",
+    "platform": "",
+    "watch_url": "",
+    "embed_url": "",
+    "chat_url": "",
+    "stream_url": ""
+  },
+  "vods": []
 }
