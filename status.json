@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-18 18:57:50 Eastern Standard Time",
-  "last_check_status": "CHECKED // OFFLINE",
-  "is_live": false,
+  "updated_at": "2026-12-18 18:58:38 Eastern Standard Time",
+  "last_check_status": "CHECKED // LIVE",
+  "is_live": true,
   "live": {
-    "title": "",
-    "platform": "",
-    "watch_url": "",
-    "embed_url": "",
-    "chat_url": "",
+    "title": "Robby Taggart Live Stream",
+    "platform": "YouTube",
+    "watch_url": "https://www.youtube.com/watch?v=_-ZUo63O4U8",
+    "embed_url": "https://www.youtube.com/embed/_-ZUo63O4U8?autoplay=1",
+    "chat_url": "https://www.youtube.com/live_chat?v=_-ZUo63O4U8&embed_domain=slobbywatchlive.github.io",
     "stream_url": ""
   },
   "vods": [
