@@ -3,6 +3,95 @@
   "last_check_status": "OFFLINE",
   "is_live": false,
   "live": null,
-  "vods": [],
+  "vods": [
+    {
+      "title": "live_20261215_230136_46H9dBmrZP8",
+      "type": "live",
+      "date": "2026-12-18",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_230136_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live_20261215_230805_46H9dBmrZP8",
+      "type": "live",
+      "date": "2026-12-18",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_230805_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live_20261216_020953_iXtDrgoKy4s",
+      "type": "live",
+      "date": "2026-12-18",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261216_020953_iXtDrgoKy4s.mp4"
+    },
+    {
+      "title": "live_20261216_022249_iXtDrgoKy4s",
+      "type": "live",
+      "date": "2026-12-18",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261216_022249_iXtDrgoKy4s.mp4"
+    },
+    {
+      "title": "live_20261216_022919_iXtDrgoKy4s",
+      "type": "live",
+      "date": "2026-12-18",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261216_022919_iXtDrgoKy4s.mp4"
+    },
+    {
+      "title": "live_20261216_163733_4y3YNi8jGqY",
+      "type": "live",
+      "date": "2026-12-18",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261216_163733_4y3YNi8jGqY.mp4"
+    },
+    {
+      "title": "live_20261217_163456_6qooicdUSiE",
+      "type": "live",
+      "date": "2026-12-18",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261217_163456_6qooicdUSiE.mp4"
+    },
+    {
+      "title": "live_20261217_180754_p2-60TJG6IU",
+      "type": "live",
+      "date": "2026-12-18",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261217_180754_p2-60TJG6IU.mp4"
+    },
+    {
+      "title": "live_20261218_024522_Ps938YkTflc",
+      "type": "live",
+      "date": "2026-12-18",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261218_024522_Ps938YkTflc.mp4"
+    },
+    {
+      "title": "live_20261218_061709_quoT_BUjV5g",
+      "type": "live",
+      "date": "2026-12-18",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261218_061709_quoT_BUjV5g.mp4"
+    },
+    {
+      "title": "live_20261218_074505_wySdvOeI7wE",
+      "type": "live",
+      "date": "2026-12-18",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261218_074505_wySdvOeI7wE.mp4"
+    }
+  ],
   "archive_url": "https://archive.org/details/SlobbyTaggart"
 }
