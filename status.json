@@ -5,6 +5,14 @@
   "live": null,
   "vods": [
     {
+      "title": "live_20261219_005025_jQ1h-xcUOec",
+      "type": "live",
+      "date": "2026-12-19",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261219_005025_jQ1h-xcUOec.mp4"
+    },
+    {
       "title": "live_20261218_200642_djW4HpDyi2E",
       "type": "live",
       "date": "2026-12-18",
