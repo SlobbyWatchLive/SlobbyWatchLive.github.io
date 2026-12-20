@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 03:12 UTC",
+  "updated_at": "2026-12-20 03:13 UTC",
   "last_check_status": "LIVE",
   "is_live": true,
   "live": {
@@ -10,6 +10,30 @@
     "chat_url": "https://www.youtube.com/live_chat?v=OWfAbzzJb6s&embed_domain=slobbywatchlive.github.io"
   },
   "vods": [
+    {
+      "title": "live_20261220_004216_C73wu1a705o",
+      "type": "live",
+      "date": "2026-12-20",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261220_004216_C73wu1a705o.mp4"
+    },
+    {
+      "title": "live_20261220_005511_C73wu1a705o",
+      "type": "live",
+      "date": "2026-12-20",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261220_005511_C73wu1a705o.mp4"
+    },
+    {
+      "title": "live_20261220_012838_C73wu1a705o",
+      "type": "live",
+      "date": "2026-12-20",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261220_012838_C73wu1a705o.mp4"
+    },
     {
       "title": "live_20261219_224613_uxWKwhn0OeA",
       "type": "live",
