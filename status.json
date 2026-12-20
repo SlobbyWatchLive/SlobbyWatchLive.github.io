@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 13:15:17 Eastern Standard Time",
+  "updated_at": "2026-12-20 18:15 UTC",
   "last_check_status": "CHECKED // LIVE",
   "is_live": true,
   "live": {
@@ -10,5 +10,15 @@
     "chat_url": "https://www.youtube.com/live_chat?v=OFokhZdrQhg&embed_domain=slobbywatchlive.github.io",
     "stream_url": ""
   },
-  "vods": []
+  "vods": [
+    {
+      "title": "live_20261220_170820_OFokhZdrQhg",
+      "type": "live",
+      "date": "2026-12-20",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261220_170820_OFokhZdrQhg.mp4"
+    }
+  ],
+  "archive_url": "https://archive.org/details/SlobbyTaggart"
 }
