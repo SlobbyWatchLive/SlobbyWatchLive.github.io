@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 13:23:23 Eastern Standard Time",
+  "updated_at": "2026-12-20 18:23 UTC",
   "last_check_status": "CHECKED // LIVE",
   "is_live": true,
   "live": {
@@ -19,5 +19,6 @@
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261220_170820_OFokhZdrQhg.mp4"
     }
-  ]
+  ],
+  "archive_url": "https://archive.org/details/SlobbyTaggart"
 }
