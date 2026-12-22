@@ -1,57 +1,14 @@
 {
-  "updated_at": "2026-12-22 15:54 UTC",
-  "last_check_status": "OFFLINE",
+  "updated_at": "2026-12-22 11:20:56 Eastern Standard Time",
+  "last_check_status": "CHECKED // OFFLINE",
   "is_live": false,
-  "live": null,
-  "vods": [
-    {
-      "title": "live_20261221_184715_YUryk-EDAdg",
-      "type": "live",
-      "date": "2026-12-22",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261221_184715_YUryk-EDAdg.mp4"
-    },
-    {
-      "title": "live_20261222_000927_FoFf1kES8kQ",
-      "type": "live",
-      "date": "2026-12-22",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261222_000927_FoFf1kES8kQ.mp4"
-    },
-    {
-      "title": "live_20261222_010745_FoFf1kES8kQ",
-      "type": "live",
-      "date": "2026-12-22",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261222_010745_FoFf1kES8kQ.mp4"
-    },
-    {
-      "title": "live_20261222_011938_FoFf1kES8kQ",
-      "type": "live",
-      "date": "2026-12-22",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261222_011938_FoFf1kES8kQ.mp4"
-    },
-    {
-      "title": "live_20261221_190644_YUryk-EDAdg",
-      "type": "live",
-      "date": "2026-12-22",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261221_190644_YUryk-EDAdg.mp4"
-    },
-    {
-      "title": "live_20261221_192822_YUryk-EDAdg",
-      "type": "live",
-      "date": "2026-12-22",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261221_192822_YUryk-EDAdg.mp4"
-    }
-  ],
-  "archive_url": "https://archive.org/details/SlobbyTaggart"
+  "live": {
+    "title": "",
+    "platform": "",
+    "watch_url": "",
+    "embed_url": "",
+    "chat_url": "",
+    "stream_url": ""
+  },
+  "vods": []
 }
