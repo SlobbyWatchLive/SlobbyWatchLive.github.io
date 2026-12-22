@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 06:21 UTC",
+  "updated_at": "2026-12-22 01:21:26 Eastern Standard Time",
   "last_check_status": "CHECKED // LIVE",
   "is_live": true,
   "live": {
@@ -27,6 +27,5 @@
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261221_192822_YUryk-EDAdg.mp4"
     }
-  ],
-  "archive_url": "https://archive.org/details/SlobbyTaggart"
+  ]
 }
