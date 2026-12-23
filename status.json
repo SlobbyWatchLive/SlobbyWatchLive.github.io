@@ -1,15 +1,8 @@
 {
-  "updated_at": "2026-12-23 09:50 UTC",
-  "last_check_status": "CHECKED // OFFLINE",
+  "updated_at": "2026-12-23 10:20 UTC",
+  "last_check_status": "OFFLINE",
   "is_live": false,
-  "live": {
-    "title": "",
-    "platform": "",
-    "watch_url": "",
-    "embed_url": "",
-    "chat_url": "",
-    "stream_url": ""
-  },
+  "live": null,
   "vods": [
     {
       "title": "live_20261223_075410_YL4lfsqwczk",
