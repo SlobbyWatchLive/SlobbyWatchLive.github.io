@@ -1,15 +1,23 @@
 {
-  "updated_at": "2026-12-24 19:31 UTC",
+  "updated_at": "2026-12-24 19:45 UTC",
   "last_check_status": "LIVE",
   "is_live": true,
   "live": {
     "video_id": "nPpFA-Q-2o8",
-    "title": "Robby Taggart is live 2026-12-24 14:31",
+    "title": "Robby Taggart is live 2026-12-24 14:44",
     "watch_url": "https://www.youtube.com/watch?v=nPpFA-Q-2o8",
     "embed_url": "https://www.youtube.com/embed/nPpFA-Q-2o8?autoplay=1",
     "chat_url": "https://www.youtube.com/live_chat?v=nPpFA-Q-2o8&embed_domain=slobbywatchlive.github.io"
   },
   "vods": [
+    {
+      "title": "live_20261224_191335_Et7SeQnJcgk",
+      "type": "live",
+      "date": "2026-12-24",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_191335_Et7SeQnJcgk.mp4"
+    },
     {
       "title": "live_20261224_172431_7AMTJ4K9KbI",
       "type": "live",
