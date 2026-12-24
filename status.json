@@ -1,14 +1,13 @@
 {
-  "updated_at": "2026-12-23 20:09:55 Eastern Standard Time",
-  "last_check_status": "CHECKED // LIVE",
+  "updated_at": "2026-12-24 01:10 UTC",
+  "last_check_status": "LIVE",
   "is_live": true,
   "live": {
-    "title": "Robby Taggart is live 2026-12-23 20:09",
-    "platform": "YouTube",
+    "video_id": "xcLAYott9s4",
+    "title": "Robby Taggart is live 2026-12-23 20:10",
     "watch_url": "https://www.youtube.com/watch?v=xcLAYott9s4",
     "embed_url": "https://www.youtube.com/embed/xcLAYott9s4?autoplay=1",
-    "chat_url": "https://www.youtube.com/live_chat?v=xcLAYott9s4&embed_domain=slobbywatchlive.github.io",
-    "stream_url": ""
+    "chat_url": "https://www.youtube.com/live_chat?v=xcLAYott9s4&embed_domain=slobbywatchlive.github.io"
   },
   "vods": [
     {
@@ -115,5 +114,6 @@
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261222_191222_ZPK_wUOku9A.mp4"
     }
-  ]
+  ],
+  "archive_url": "https://archive.org/details/SlobbyTaggart"
 }
