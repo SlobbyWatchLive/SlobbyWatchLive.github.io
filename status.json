@@ -1,15 +1,31 @@
 {
-  "updated_at": "2026-12-24 02:28 UTC",
+  "updated_at": "2026-12-24 02:29 UTC",
   "last_check_status": "LIVE",
   "is_live": true,
   "live": {
     "video_id": "L6T5S1ztxOg",
-    "title": "Robby Taggart is live 2026-12-23 21:28",
+    "title": "Robby Taggart is live 2026-12-23 21:29",
     "watch_url": "https://www.youtube.com/watch?v=L6T5S1ztxOg",
     "embed_url": "https://www.youtube.com/embed/L6T5S1ztxOg?autoplay=1",
     "chat_url": "https://www.youtube.com/live_chat?v=L6T5S1ztxOg&embed_domain=slobbywatchlive.github.io"
   },
   "vods": [
+    {
+      "title": "live_20261223_233917_p5RUWHXPJac",
+      "type": "live",
+      "date": "2026-12-24",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261223_233917_p5RUWHXPJac.mp4"
+    },
+    {
+      "title": "live_20261223_234537_p5RUWHXPJac",
+      "type": "live",
+      "date": "2026-12-24",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261223_234537_p5RUWHXPJac.mp4"
+    },
     {
       "title": "live_20261223_214408_UcARi2sucXo",
       "type": "live",
