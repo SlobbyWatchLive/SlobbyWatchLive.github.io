@@ -1,15 +1,39 @@
 {
-  "updated_at": "2026-12-25 03:32 UTC",
+  "updated_at": "2026-12-25 04:00 UTC",
   "last_check_status": "LIVE",
   "is_live": true,
   "live": {
     "video_id": "U4QvmaTnLQY",
-    "title": "Robby Taggart is live 2026-12-24 22:32",
+    "title": "Robby Taggart is live 2026-12-24 23:00",
     "watch_url": "https://www.youtube.com/watch?v=U4QvmaTnLQY",
     "embed_url": "https://www.youtube.com/embed/U4QvmaTnLQY?autoplay=1",
     "chat_url": "https://www.youtube.com/live_chat?v=U4QvmaTnLQY&embed_domain=slobbywatchlive.github.io"
   },
   "vods": [
+    {
+      "title": "live_20261224_193016_nPpFA-Q-2o8",
+      "type": "live",
+      "date": "2026-12-25",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_193016_nPpFA-Q-2o8.mp4"
+    },
+    {
+      "title": "live_20261224_235814_jvXVcgGWRrw",
+      "type": "live",
+      "date": "2026-12-25",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_235814_jvXVcgGWRrw.mp4"
+    },
+    {
+      "title": "live_20261225_001353_qCD6rQc2A88",
+      "type": "live",
+      "date": "2026-12-25",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_001353_qCD6rQc2A88.mp4"
+    },
     {
       "title": "live_20261224_200741_nPpFA-Q-2o8",
       "type": "live",
