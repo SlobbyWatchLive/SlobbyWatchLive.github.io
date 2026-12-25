@@ -1,9 +1,24 @@
 {
-  "updated_at": "2026-12-25 21:53 UTC",
-  "last_check_status": "OFFLINE",
+  "updated_at": "2026-12-25 21:56 UTC",
+  "last_check_status": "CHECKED // OFFLINE",
   "is_live": false,
-  "live": null,
+  "live": {
+    "title": "",
+    "platform": "",
+    "watch_url": "",
+    "embed_url": "",
+    "chat_url": "",
+    "stream_url": ""
+  },
   "vods": [
+    {
+      "title": "live_20261225_214844_Wgko0lj_EGs",
+      "type": "live",
+      "date": "2026-12-25",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_214844_Wgko0lj_EGs.mp4"
+    },
     {
       "title": "live_20261225_190451_Wgko0lj_EGs",
       "type": "live",
