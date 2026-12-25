@@ -1,15 +1,55 @@
 {
-  "updated_at": "2026-12-25 15:40 UTC",
+  "updated_at": "2026-12-25 15:56 UTC",
   "last_check_status": "LIVE",
   "is_live": true,
   "live": {
     "video_id": "Uy-nzeJF0gM",
-    "title": "Robby Taggart is live 2026-12-25 10:40",
+    "title": "Robby Taggart is live 2026-12-25 10:56",
     "watch_url": "https://www.youtube.com/watch?v=Uy-nzeJF0gM",
     "embed_url": "https://www.youtube.com/embed/Uy-nzeJF0gM?autoplay=1",
     "chat_url": "https://www.youtube.com/live_chat?v=Uy-nzeJF0gM&embed_domain=slobbywatchlive.github.io"
   },
   "vods": [
+    {
+      "title": "live_20261225_100437_Uy-nzeJF0gM",
+      "type": "live",
+      "date": "2026-12-25",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_100437_Uy-nzeJF0gM.mp4"
+    },
+    {
+      "title": "live_20261225_124620_Uy-nzeJF0gM",
+      "type": "live",
+      "date": "2026-12-25",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_124620_Uy-nzeJF0gM.mp4"
+    },
+    {
+      "title": "live_20261225_143414_Uy-nzeJF0gM",
+      "type": "live",
+      "date": "2026-12-25",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_143414_Uy-nzeJF0gM.mp4"
+    },
+    {
+      "title": "live_20261225_151040_Uy-nzeJF0gM",
+      "type": "live",
+      "date": "2026-12-25",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_151040_Uy-nzeJF0gM.mp4"
+    },
+    {
+      "title": "live_20261225_151702_Uy-nzeJF0gM",
+      "type": "live",
+      "date": "2026-12-25",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_151702_Uy-nzeJF0gM.mp4"
+    },
     {
       "title": "live_20261225_091216_o2PVD7MG8S4",
       "type": "live",
