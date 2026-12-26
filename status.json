@@ -11,6 +11,22 @@
   },
   "vods": [
     {
+      "title": "live_20261226_010321_1AMx4e8In6Y",
+      "type": "live",
+      "date": "2026-12-26",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261226_010321_1AMx4e8In6Y.mp4"
+    },
+    {
+      "title": "live_20261226_011514_1AMx4e8In6Y",
+      "type": "live",
+      "date": "2026-12-26",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261226_011514_1AMx4e8In6Y.mp4"
+    },
+    {
       "title": "live_20261226_000308_h9bFKP82eRY",
       "type": "live",
       "date": "2026-12-26",
