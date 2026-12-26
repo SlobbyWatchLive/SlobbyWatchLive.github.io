@@ -11,6 +11,14 @@
   },
   "vods": [
     {
+      "title": "live_20261226_022941_EB9o8zBHOJk",
+      "type": "live",
+      "date": "2026-12-26",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261226_022941_EB9o8zBHOJk.mp4"
+    },
+    {
       "title": "live_20261226_022522_EB9o8zBHOJk",
       "type": "live",
       "date": "2026-12-26",
