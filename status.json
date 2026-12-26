@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 19:20:39 Eastern Standard Time",
+  "updated_at": "2026-12-26 00:23 UTC",
   "last_check_status": "CHECKED // OFFLINE",
   "is_live": false,
   "live": {
@@ -11,6 +11,46 @@
     "stream_url": ""
   },
   "vods": [
+    {
+      "title": "live_20261225_221011_wSGkNtvY7J8",
+      "type": "live",
+      "date": "2026-12-25",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_221011_wSGkNtvY7J8.mp4"
+    },
+    {
+      "title": "live_20261225_230155_wSGkNtvY7J8",
+      "type": "live",
+      "date": "2026-12-26",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_230155_wSGkNtvY7J8.mp4"
+    },
+    {
+      "title": "live_20261225_230509_wSGkNtvY7J8",
+      "type": "live",
+      "date": "2026-12-26",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_230509_wSGkNtvY7J8.mp4"
+    },
+    {
+      "title": "live_20261225_230823_wSGkNtvY7J8",
+      "type": "live",
+      "date": "2026-12-26",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_230823_wSGkNtvY7J8.mp4"
+    },
+    {
+      "title": "live_20261225_231347_wSGkNtvY7J8",
+      "type": "live",
+      "date": "2026-12-26",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_231347_wSGkNtvY7J8.mp4"
+    },
     {
       "title": "live_20261225_214216_Wgko0lj_EGs",
       "type": "live",
@@ -579,5 +619,6 @@
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261222_191222_ZPK_wUOku9A.mp4"
     }
-  ]
+  ],
+  "archive_url": "https://archive.org/details/SlobbyTaggart"
 }
