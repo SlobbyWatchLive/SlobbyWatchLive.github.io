@@ -1,13 +1,14 @@
 {
-  "updated_at": "2026-12-26 07:55 UTC",
-  "last_check_status": "LIVE",
-  "is_live": true,
+  "updated_at": "2026-12-26 02:56:15 Eastern Standard Time",
+  "last_check_status": "CHECKED // OFFLINE",
+  "is_live": false,
   "live": {
-    "video_id": "rj3PKsg9snU",
-    "title": "Robby Taggart is live 2026-12-26 02:55",
-    "watch_url": "https://www.youtube.com/watch?v=rj3PKsg9snU",
-    "embed_url": "https://www.youtube.com/embed/rj3PKsg9snU?autoplay=1",
-    "chat_url": "https://www.youtube.com/live_chat?v=rj3PKsg9snU&embed_domain=slobbywatchlive.github.io"
+    "title": "",
+    "platform": "",
+    "watch_url": "",
+    "embed_url": "",
+    "chat_url": "",
+    "stream_url": ""
   },
   "vods": [
     {
@@ -690,6 +691,5 @@
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261222_191222_ZPK_wUOku9A.mp4"
     }
-  ],
-  "archive_url": "https://archive.org/details/SlobbyTaggart"
+  ]
 }
