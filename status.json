@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 00:23 UTC",
+  "updated_at": "2026-12-26 00:26 UTC",
   "last_check_status": "CHECKED // OFFLINE",
   "is_live": false,
   "live": {
@@ -11,6 +11,14 @@
     "stream_url": ""
   },
   "vods": [
+    {
+      "title": "live_20261226_000622_h9bFKP82eRY",
+      "type": "live",
+      "date": "2026-12-26",
+      "identifier": "SlobbyTaggart",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261226_000622_h9bFKP82eRY.mp4"
+    },
     {
       "title": "live_20261225_221011_wSGkNtvY7J8",
       "type": "live",
