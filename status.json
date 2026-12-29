@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T23:05:27-05:00",
+  "updated_at": "2026-12-29T01:11:49-05:00",
   "last_check_status": "CHECKED // LIVE",
   "is_live": true,
   "live": {
@@ -12,844 +12,1852 @@
   },
   "vods": [
     {
-      "title": "live_20261228_050056_-V-AcsazbPI",
-      "type": "live",
-      "date": "2026-12-28",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261228 190529 9I4kE8grAQk",
+      "video_id": "",
+      "date": "1798494380",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261228_190529_9I4kE8grAQk.mp4"
+    },
+    {
+      "title": "live 20261228 185711 9I4kE8grAQk",
+      "video_id": "",
+      "date": "1798490985",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261228_185711_9I4kE8grAQk.mp4"
+    },
+    {
+      "title": "live 20261228 183627 9I4kE8grAQk",
+      "video_id": "",
+      "date": "1798489162",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261228_183627_9I4kE8grAQk.mp4"
+    },
+    {
+      "title": "live 20261228 153604 9I4kE8grAQk",
+      "video_id": "",
+      "date": "1798487863",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261228_153604_9I4kE8grAQk.mp4"
+    },
+    {
+      "title": "live 20261228 050056 -V-AcsazbPI",
+      "video_id": "",
+      "date": "1798448265",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261228_050056_-V-AcsazbPI.mp4"
     },
     {
-      "title": "live_20261228_004437_qa1V0ubJmQg",
-      "type": "live",
-      "date": "2026-12-28",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261228_004437_qa1V0ubJmQg.mp4"
-    },
-    {
-      "title": "live_20261228_031754_qa1V0ubJmQg",
-      "type": "live",
-      "date": "2026-12-28",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261228_031754_qa1V0ubJmQg.mp4"
-    },
-    {
-      "title": "live_20261228_040627_CjhF98FicrQ",
-      "type": "live",
-      "date": "2026-12-28",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261228_040627_CjhF98FicrQ.mp4"
-    },
-    {
-      "title": "live_20261228_041852_CjhF98FicrQ",
-      "type": "live",
-      "date": "2026-12-28",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261228 041852 CjhF98FicrQ",
+      "video_id": "",
+      "date": "1798443444",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261228_041852_CjhF98FicrQ.mp4"
     },
     {
-      "title": "live_20261228_014646_qa1V0ubJmQg",
-      "type": "live",
-      "date": "2026-12-28",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261228 040627 CjhF98FicrQ",
+      "video_id": "",
+      "date": "1798443055",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261228_014646_qa1V0ubJmQg.mp4"
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261228_040627_CjhF98FicrQ.mp4"
     },
     {
-      "title": "live_20261228_031550_qa1V0ubJmQg",
-      "type": "live",
-      "date": "2026-12-28",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261228 031754 qa1V0ubJmQg",
+      "video_id": "",
+      "date": "1798443046",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261228_031754_qa1V0ubJmQg.mp4"
+    },
+    {
+      "title": "live 20261228 004437 qa1V0ubJmQg",
+      "video_id": "",
+      "date": "1798441984",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261228_004437_qa1V0ubJmQg.mp4"
+    },
+    {
+      "title": "live 20261228 031550 qa1V0ubJmQg",
+      "video_id": "",
+      "date": "1798436480",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261228_031550_qa1V0ubJmQg.mp4"
     },
     {
-      "title": "live_20261227_210758_W9mWyj_ic5c",
-      "type": "live",
-      "date": "2026-12-28",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261228 014646 qa1V0ubJmQg",
+      "video_id": "",
+      "date": "1798435349",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261228_014646_qa1V0ubJmQg.mp4"
+    },
+    {
+      "title": "live 20261227 210758 W9mWyj ic5c",
+      "video_id": "",
+      "date": "1798421549",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261227_210758_W9mWyj_ic5c.mp4"
     },
     {
-      "title": "live_20261227_212126_W9mWyj_ic5c",
-      "type": "live",
-      "date": "2026-12-28",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261227_212126_W9mWyj_ic5c.mp4"
-    },
-    {
-      "title": "live_20261227_221006_W9mWyj_ic5c",
-      "type": "live",
-      "date": "2026-12-28",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261227_221006_W9mWyj_ic5c.mp4"
-    },
-    {
-      "title": "live_20261227_221721_W9mWyj_ic5c",
-      "type": "live",
-      "date": "2026-12-28",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261227 221721 W9mWyj ic5c",
+      "video_id": "",
+      "date": "1798418634",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261227_221721_W9mWyj_ic5c.mp4"
     },
     {
-      "title": "live_20261227_201507_WGa8PVA4MQM",
-      "type": "live",
-      "date": "2026-12-27",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261227 221006 W9mWyj ic5c",
+      "video_id": "",
+      "date": "1798418039",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261227_201507_WGa8PVA4MQM.mp4"
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261227_221006_W9mWyj_ic5c.mp4"
     },
     {
-      "title": "live_20261227_202733_WGa8PVA4MQM",
-      "type": "live",
-      "date": "2026-12-27",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261227 212126 W9mWyj ic5c",
+      "video_id": "",
+      "date": "1798417227",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261227_212126_W9mWyj_ic5c.mp4"
+    },
+    {
+      "title": "live 20261227 202733 WGa8PVA4MQM",
+      "video_id": "",
+      "date": "1798406576",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261227_202733_WGa8PVA4MQM.mp4"
     },
     {
-      "title": "live_20261227_171641_iUghwp5EwUg",
-      "type": "live",
-      "date": "2026-12-27",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261227 201507 WGa8PVA4MQM",
+      "video_id": "",
+      "date": "1798405774",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261227_171641_iUghwp5EwUg.mp4"
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261227_201507_WGa8PVA4MQM.mp4"
     },
     {
-      "title": "live_20261227_180627_iUghwp5EwUg",
-      "type": "live",
-      "date": "2026-12-27",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261227 180627 iUghwp5EwUg",
+      "video_id": "",
+      "date": "1798404574",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261227_180627_iUghwp5EwUg.mp4"
     },
     {
-      "title": "live_20261226_185407_t2EaV6hSPgg",
-      "type": "live",
-      "date": "2026-12-27",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261227 171641 iUghwp5EwUg",
+      "video_id": "",
+      "date": "1798402525",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261226_185407_t2EaV6hSPgg.mp4"
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261227_171641_iUghwp5EwUg.mp4"
     },
     {
-      "title": "live_20261226_190812_t2EaV6hSPgg",
-      "type": "live",
-      "date": "2026-12-27",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261226_190812_t2EaV6hSPgg.mp4"
-    },
-    {
-      "title": "live_20261226_195015_t2EaV6hSPgg",
-      "type": "live",
-      "date": "2026-12-27",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261226 195015 t2EaV6hSPgg",
+      "video_id": "",
+      "date": "1798379069",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261226_195015_t2EaV6hSPgg.mp4"
     },
     {
-      "title": "live_20261226_174637_hJGExo30dB4",
-      "type": "live",
-      "date": "2026-12-26",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261226 190812 t2EaV6hSPgg",
+      "video_id": "",
+      "date": "1798364133",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261226_190812_t2EaV6hSPgg.mp4"
+    },
+    {
+      "title": "live 20261226 185407 t2EaV6hSPgg",
+      "video_id": "",
+      "date": "1798349559",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261226_185407_t2EaV6hSPgg.mp4"
+    },
+    {
+      "title": "live 20261226 174637 hJGExo30dB4",
+      "video_id": "",
+      "date": "1798309344",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261226_174637_hJGExo30dB4.mp4"
     },
     {
-      "title": "live_20261226_060957_rj3PKsg9snU",
-      "type": "live",
-      "date": "2026-12-26",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261226 060957 rj3PKsg9snU",
+      "video_id": "",
+      "date": "1798274039",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261226_060957_rj3PKsg9snU.mp4"
     },
     {
-      "title": "live_20261226_024656_EB9o8zBHOJk",
-      "type": "live",
-      "date": "2026-12-26",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261226 024656 EB9o8zBHOJk",
+      "video_id": "",
+      "date": "1798254294",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261226_024656_EB9o8zBHOJk.mp4"
     },
     {
-      "title": "live_20261226_022941_EB9o8zBHOJk",
-      "type": "live",
-      "date": "2026-12-26",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261226 022941 EB9o8zBHOJk",
+      "video_id": "",
+      "date": "1798253267",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261226_022941_EB9o8zBHOJk.mp4"
     },
     {
-      "title": "live_20261226_022522_EB9o8zBHOJk",
-      "type": "live",
-      "date": "2026-12-26",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261226 022522 EB9o8zBHOJk",
+      "video_id": "",
+      "date": "1798252958",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261226_022522_EB9o8zBHOJk.mp4"
     },
     {
-      "title": "live_20261226_015259_EB9o8zBHOJk",
-      "type": "live",
-      "date": "2026-12-26",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261226_015259_EB9o8zBHOJk.mp4"
-    },
-    {
-      "title": "live_20261226_020803_EB9o8zBHOJk",
-      "type": "live",
-      "date": "2026-12-26",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261226 020803 EB9o8zBHOJk",
+      "video_id": "",
+      "date": "1798251945",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261226_020803_EB9o8zBHOJk.mp4"
     },
     {
-      "title": "live_20261226_010321_1AMx4e8In6Y",
-      "type": "live",
-      "date": "2026-12-26",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261226 015259 EB9o8zBHOJk",
+      "video_id": "",
+      "date": "1798251483",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261226_010321_1AMx4e8In6Y.mp4"
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261226_015259_EB9o8zBHOJk.mp4"
     },
     {
-      "title": "live_20261226_011514_1AMx4e8In6Y",
-      "type": "live",
-      "date": "2026-12-26",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261226 011514 1AMx4e8In6Y",
+      "video_id": "",
+      "date": "1798250950",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261226_011514_1AMx4e8In6Y.mp4"
     },
     {
-      "title": "live_20261226_000308_h9bFKP82eRY",
-      "type": "live",
-      "date": "2026-12-26",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261226 010321 1AMx4e8In6Y",
+      "video_id": "",
+      "date": "1798250524",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261226_010321_1AMx4e8In6Y.mp4"
+    },
+    {
+      "title": "live 20261226 000308 h9bFKP82eRY",
+      "video_id": "",
+      "date": "1798244981",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261226_000308_h9bFKP82eRY.mp4"
     },
     {
-      "title": "live_20261226_000622_h9bFKP82eRY",
-      "type": "live",
-      "date": "2026-12-26",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261226 000622 h9bFKP82eRY",
+      "video_id": "",
+      "date": "1798244816",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261226_000622_h9bFKP82eRY.mp4"
     },
     {
-      "title": "live_20261225_221011_wSGkNtvY7J8",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_221011_wSGkNtvY7J8.mp4"
-    },
-    {
-      "title": "live_20261225_230155_wSGkNtvY7J8",
-      "type": "live",
-      "date": "2026-12-26",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_230155_wSGkNtvY7J8.mp4"
-    },
-    {
-      "title": "live_20261225_230509_wSGkNtvY7J8",
-      "type": "live",
-      "date": "2026-12-26",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_230509_wSGkNtvY7J8.mp4"
-    },
-    {
-      "title": "live_20261225_230823_wSGkNtvY7J8",
-      "type": "live",
-      "date": "2026-12-26",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_230823_wSGkNtvY7J8.mp4"
-    },
-    {
-      "title": "live_20261225_231347_wSGkNtvY7J8",
-      "type": "live",
-      "date": "2026-12-26",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261225 231347 wSGkNtvY7J8",
+      "video_id": "",
+      "date": "1798244583",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_231347_wSGkNtvY7J8.mp4"
     },
     {
-      "title": "live_20261225_214216_Wgko0lj_EGs",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261225 230823 wSGkNtvY7J8",
+      "video_id": "",
+      "date": "1798244472",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_230823_wSGkNtvY7J8.mp4"
+    },
+    {
+      "title": "live 20261225 230509 wSGkNtvY7J8",
+      "video_id": "",
+      "date": "1798243864",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_230509_wSGkNtvY7J8.mp4"
+    },
+    {
+      "title": "live 20261225 230155 wSGkNtvY7J8",
+      "video_id": "",
+      "date": "1798243460",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_230155_wSGkNtvY7J8.mp4"
+    },
+    {
+      "title": "live 20261225 221011 wSGkNtvY7J8",
+      "video_id": "",
+      "date": "1798242410",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_221011_wSGkNtvY7J8.mp4"
+    },
+    {
+      "title": "live 20261225 214216 Wgko0lj EGs",
+      "video_id": "",
+      "date": "1798236530",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_214216_Wgko0lj_EGs.mp4"
     },
     {
-      "title": "live_20261225_214844_Wgko0lj_EGs",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261225 214844 Wgko0lj EGs",
+      "video_id": "",
+      "date": "1798236461",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_214844_Wgko0lj_EGs.mp4"
     },
     {
-      "title": "live_20261225_190451_Wgko0lj_EGs",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_190451_Wgko0lj_EGs.mp4"
-    },
-    {
-      "title": "live_20261225_204156_Wgko0lj_EGs",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261225 204156 Wgko0lj EGs",
+      "video_id": "",
+      "date": "1798235634",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_204156_Wgko0lj_EGs.mp4"
     },
     {
-      "title": "live_20261225_185156_VTxPe6X2UO4",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261225 190451 Wgko0lj EGs",
+      "video_id": "",
+      "date": "1798234624",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_190451_Wgko0lj_EGs.mp4"
+    },
+    {
+      "title": "live 20261225 185156 VTxPe6X2UO4",
+      "video_id": "",
+      "date": "1798226515",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_185156_VTxPe6X2UO4.mp4"
     },
     {
-      "title": "live_20261225_181758_F9KtZ1pQMa8",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261225 181758 F9KtZ1pQMa8",
+      "video_id": "",
+      "date": "1798224393",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_181758_F9KtZ1pQMa8.mp4"
     },
     {
-      "title": "live_20261225_180253_Uy-nzeJF0gM",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261225 180253 Uy-nzeJF0gM",
+      "video_id": "",
+      "date": "1798222953",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_180253_Uy-nzeJF0gM.mp4"
     },
     {
-      "title": "live_20261225_174014_Uy-nzeJF0gM.temp",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_174014_Uy-nzeJF0gM.temp.mp4"
-    },
-    {
-      "title": "live_20261225_175729_Uy-nzeJF0gM",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261225 175729 Uy-nzeJF0gM",
+      "video_id": "",
+      "date": "1798222540",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_175729_Uy-nzeJF0gM.mp4"
     },
     {
-      "title": "live_20261225_174014_Uy-nzeJF0gM",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261225 174014 Uy-nzeJF0gM.temp",
+      "video_id": "",
+      "date": "1798221641",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_174014_Uy-nzeJF0gM.temp.mp4"
+    },
+    {
+      "title": "live 20261225 174014 Uy-nzeJF0gM",
+      "video_id": "",
+      "date": "1798221541",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_174014_Uy-nzeJF0gM.mp4"
     },
     {
-      "title": "live_20261225_170907_Uy-nzeJF0gM",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_170907_Uy-nzeJF0gM.mp4"
-    },
-    {
-      "title": "live_20261225_171528_Uy-nzeJF0gM",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_171528_Uy-nzeJF0gM.mp4"
-    },
-    {
-      "title": "live_20261225_172154_Uy-nzeJF0gM",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261225 172154 Uy-nzeJF0gM",
+      "video_id": "",
+      "date": "1798220423",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_172154_Uy-nzeJF0gM.mp4"
     },
     {
-      "title": "live_20261225_152337_Uy-nzeJF0gM",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261225 171528 Uy-nzeJF0gM",
+      "video_id": "",
+      "date": "1798220110",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_152337_Uy-nzeJF0gM.mp4"
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_171528_Uy-nzeJF0gM.mp4"
     },
     {
-      "title": "live_20261225_170247_Uy-nzeJF0gM",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261225 170907 Uy-nzeJF0gM",
+      "video_id": "",
+      "date": "1798220106",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_170907_Uy-nzeJF0gM.mp4"
+    },
+    {
+      "title": "live 20261225 170247 Uy-nzeJF0gM",
+      "video_id": "",
+      "date": "1798219806",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_170247_Uy-nzeJF0gM.mp4"
     },
     {
-      "title": "live_20261225_152650_Uy-nzeJF0gM",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261225 152337 Uy-nzeJF0gM",
+      "video_id": "",
+      "date": "1798219706",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_152650_Uy-nzeJF0gM.mp4"
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_152337_Uy-nzeJF0gM.mp4"
     },
     {
-      "title": "live_20261225_153924_Uy-nzeJF0gM",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_153924_Uy-nzeJF0gM.mp4"
-    },
-    {
-      "title": "live_20261225_163836_Uy-nzeJF0gM",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_163836_Uy-nzeJF0gM.mp4"
-    },
-    {
-      "title": "live_20261225_165008_Uy-nzeJF0gM",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261225 165008 Uy-nzeJF0gM",
+      "video_id": "",
+      "date": "1798219234",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_165008_Uy-nzeJF0gM.mp4"
     },
     {
-      "title": "live_20261225_100437_Uy-nzeJF0gM",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261225 163836 Uy-nzeJF0gM",
+      "video_id": "",
+      "date": "1798219161",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_100437_Uy-nzeJF0gM.mp4"
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_163836_Uy-nzeJF0gM.mp4"
     },
     {
-      "title": "live_20261225_124620_Uy-nzeJF0gM",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261225 153924 Uy-nzeJF0gM",
+      "video_id": "",
+      "date": "1798219038",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_124620_Uy-nzeJF0gM.mp4"
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_153924_Uy-nzeJF0gM.mp4"
     },
     {
-      "title": "live_20261225_143414_Uy-nzeJF0gM",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261225 152650 Uy-nzeJF0gM",
+      "video_id": "",
+      "date": "1798218859",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_143414_Uy-nzeJF0gM.mp4"
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_152650_Uy-nzeJF0gM.mp4"
     },
     {
-      "title": "live_20261225_151040_Uy-nzeJF0gM",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_151040_Uy-nzeJF0gM.mp4"
-    },
-    {
-      "title": "live_20261225_151702_Uy-nzeJF0gM",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261225 151702 Uy-nzeJF0gM",
+      "video_id": "",
+      "date": "1798214183",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_151702_Uy-nzeJF0gM.mp4"
     },
     {
-      "title": "live_20261225_091216_o2PVD7MG8S4",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261225 151040 Uy-nzeJF0gM",
+      "video_id": "",
+      "date": "1798214165",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_151040_Uy-nzeJF0gM.mp4"
+    },
+    {
+      "title": "live 20261225 143414 Uy-nzeJF0gM",
+      "video_id": "",
+      "date": "1798214134",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_143414_Uy-nzeJF0gM.mp4"
+    },
+    {
+      "title": "live 20261225 124620 Uy-nzeJF0gM",
+      "video_id": "",
+      "date": "1798213855",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_124620_Uy-nzeJF0gM.mp4"
+    },
+    {
+      "title": "live 20261225 100437 Uy-nzeJF0gM",
+      "video_id": "",
+      "date": "1798213421",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_100437_Uy-nzeJF0gM.mp4"
+    },
+    {
+      "title": "live 20261225 091216 o2PVD7MG8S4",
+      "video_id": "",
+      "date": "1798192792",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_091216_o2PVD7MG8S4.mp4"
     },
     {
-      "title": "live_20261225_071922_1vSiFsmv6CA",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261225 071922 1vSiFsmv6CA",
+      "video_id": "",
+      "date": "1798188262",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_071922_1vSiFsmv6CA.mp4"
     },
     {
-      "title": "live_20261225_064357_ydEj3XT5BPg",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_064357_ydEj3XT5BPg.mp4"
-    },
-    {
-      "title": "live_20261225_063533_ydEj3XT5BPg",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_063533_ydEj3XT5BPg.mp4"
-    },
-    {
-      "title": "live_20261225_064914_ydEj3XT5BPg",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261225 064914 ydEj3XT5BPg",
+      "video_id": "",
+      "date": "1798184357",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_064914_ydEj3XT5BPg.mp4"
     },
     {
-      "title": "live_20261225_062821_BLpIFHuae9o",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261225 064357 ydEj3XT5BPg",
+      "video_id": "",
+      "date": "1798184293",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_064357_ydEj3XT5BPg.mp4"
+    },
+    {
+      "title": "live 20261225 063533 ydEj3XT5BPg",
+      "video_id": "",
+      "date": "1798184183",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_063533_ydEj3XT5BPg.mp4"
+    },
+    {
+      "title": "live 20261225 062821 BLpIFHuae9o",
+      "video_id": "",
+      "date": "1798181211",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_062821_BLpIFHuae9o.mp4"
     },
     {
-      "title": "live_20261225_032009_U4QvmaTnLQY",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_032009_U4QvmaTnLQY.mp4"
-    },
-    {
-      "title": "live_20261225_033140_U4QvmaTnLQY",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_033140_U4QvmaTnLQY.mp4"
-    },
-    {
-      "title": "live_20261225_041006_U4QvmaTnLQY",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261225 041006 U4QvmaTnLQY",
+      "video_id": "",
+      "date": "1798180356",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_041006_U4QvmaTnLQY.mp4"
     },
     {
-      "title": "live_20261224_193016_nPpFA-Q-2o8",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261225 033140 U4QvmaTnLQY",
+      "video_id": "",
+      "date": "1798179158",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_193016_nPpFA-Q-2o8.mp4"
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_033140_U4QvmaTnLQY.mp4"
     },
     {
-      "title": "live_20261224_235814_jvXVcgGWRrw",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261225 032009 U4QvmaTnLQY",
+      "video_id": "",
+      "date": "1798177228",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_235814_jvXVcgGWRrw.mp4"
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_032009_U4QvmaTnLQY.mp4"
     },
     {
-      "title": "live_20261225_001353_qCD6rQc2A88",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261225 001353 qCD6rQc2A88",
+      "video_id": "",
+      "date": "1798171189",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261225_001353_qCD6rQc2A88.mp4"
     },
     {
-      "title": "live_20261224_200741_nPpFA-Q-2o8",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261224 235814 jvXVcgGWRrw",
+      "video_id": "",
+      "date": "1798170513",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_200741_nPpFA-Q-2o8.mp4"
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_235814_jvXVcgGWRrw.mp4"
     },
     {
-      "title": "live_20261224_214212_nPpFA-Q-2o8",
-      "type": "live",
-      "date": "2026-12-25",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261224 193016 nPpFA-Q-2o8",
+      "video_id": "",
+      "date": "1798170053",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_193016_nPpFA-Q-2o8.mp4"
+    },
+    {
+      "title": "live 20261224 214212 nPpFA-Q-2o8",
+      "video_id": "",
+      "date": "1798162834",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_214212_nPpFA-Q-2o8.mp4"
     },
     {
-      "title": "live_20261224_191335_Et7SeQnJcgk",
-      "type": "live",
-      "date": "2026-12-24",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261224 200741 nPpFA-Q-2o8",
+      "video_id": "",
+      "date": "1798160999",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_200741_nPpFA-Q-2o8.mp4"
+    },
+    {
+      "title": "live 20261224 191335 Et7SeQnJcgk",
+      "video_id": "",
+      "date": "1798142169",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_191335_Et7SeQnJcgk.mp4"
     },
     {
-      "title": "live_20261224_172431_7AMTJ4K9KbI",
-      "type": "live",
-      "date": "2026-12-24",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_172431_7AMTJ4K9KbI.mp4"
-    },
-    {
-      "title": "live_20261224_182049_7AMTJ4K9KbI",
-      "type": "live",
-      "date": "2026-12-24",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_182049_7AMTJ4K9KbI.mp4"
-    },
-    {
-      "title": "live_20261224_183831_7AMTJ4K9KbI",
-      "type": "live",
-      "date": "2026-12-24",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_183831_7AMTJ4K9KbI.mp4"
-    },
-    {
-      "title": "live_20261224_184145_7AMTJ4K9KbI",
-      "type": "live",
-      "date": "2026-12-24",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261224 184145 7AMTJ4K9KbI",
+      "video_id": "",
+      "date": "1798139587",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_184145_7AMTJ4K9KbI.mp4"
     },
     {
-      "title": "live_20261224_161245_7AMTJ4K9KbI",
-      "type": "live",
-      "date": "2026-12-24",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261224 183831 7AMTJ4K9KbI",
+      "video_id": "",
+      "date": "1798139576",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_161245_7AMTJ4K9KbI.mp4"
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_183831_7AMTJ4K9KbI.mp4"
     },
     {
-      "title": "live_20261224_174011_7AMTJ4K9KbI",
-      "type": "live",
-      "date": "2026-12-24",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261224 182049 7AMTJ4K9KbI",
+      "video_id": "",
+      "date": "1798139568",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_182049_7AMTJ4K9KbI.mp4"
+    },
+    {
+      "title": "live 20261224 172431 7AMTJ4K9KbI",
+      "video_id": "",
+      "date": "1798139557",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_172431_7AMTJ4K9KbI.mp4"
+    },
+    {
+      "title": "live 20261224 174011 7AMTJ4K9KbI",
+      "video_id": "",
+      "date": "1798139058",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_174011_7AMTJ4K9KbI.mp4"
     },
     {
-      "title": "live_20261224_032036_DXg53nyHSjs",
-      "type": "live",
-      "date": "2026-12-24",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261224 161245 7AMTJ4K9KbI",
+      "video_id": "",
+      "date": "1798138049",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_032036_DXg53nyHSjs.mp4"
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_161245_7AMTJ4K9KbI.mp4"
     },
     {
-      "title": "live_20261224_032349_DXg53nyHSjs",
-      "type": "live",
-      "date": "2026-12-24",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_032349_DXg53nyHSjs.mp4"
-    },
-    {
-      "title": "live_20261224_032559_DXg53nyHSjs",
-      "type": "live",
-      "date": "2026-12-24",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261224 032559 DXg53nyHSjs",
+      "video_id": "",
+      "date": "1798101169",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_032559_DXg53nyHSjs.mp4"
     },
     {
-      "title": "live_20261223_220751_p5RUWHXPJac",
-      "type": "live",
-      "date": "2026-12-24",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261224 032349 DXg53nyHSjs",
+      "video_id": "",
+      "date": "1798098111",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261223_220751_p5RUWHXPJac.mp4"
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_032349_DXg53nyHSjs.mp4"
     },
     {
-      "title": "live_20261224_002712_gBjDYKQidVU",
-      "type": "live",
-      "date": "2026-12-24",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261224 032036 DXg53nyHSjs",
+      "video_id": "",
+      "date": "1798093397",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_002712_gBjDYKQidVU.mp4"
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_032036_DXg53nyHSjs.mp4"
     },
     {
-      "title": "live_20261224_002921_297uU1m4SEA",
-      "type": "live",
-      "date": "2026-12-24",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_002921_297uU1m4SEA.mp4"
-    },
-    {
-      "title": "live_20261224_003745_71c0jgPS7_Q",
-      "type": "live",
-      "date": "2026-12-24",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_003745_71c0jgPS7_Q.mp4"
-    },
-    {
-      "title": "live_20261224_004059_zNErTYDby4k",
-      "type": "live",
-      "date": "2026-12-24",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_004059_zNErTYDby4k.mp4"
-    },
-    {
-      "title": "live_20261224_004923_xcLAYott9s4",
-      "type": "live",
-      "date": "2026-12-24",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_004923_xcLAYott9s4.mp4"
-    },
-    {
-      "title": "live_20261224_011011_xcLAYott9s4",
-      "type": "live",
-      "date": "2026-12-24",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_011011_xcLAYott9s4.mp4"
-    },
-    {
-      "title": "live_20261224_012751_xcLAYott9s4",
-      "type": "live",
-      "date": "2026-12-24",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261224 012751 xcLAYott9s4",
+      "video_id": "",
+      "date": "1798084821",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_012751_xcLAYott9s4.mp4"
     },
     {
-      "title": "live_20261223_233917_p5RUWHXPJac",
-      "type": "live",
-      "date": "2026-12-24",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261224 011011 xcLAYott9s4",
+      "video_id": "",
+      "date": "1798084811",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261223_233917_p5RUWHXPJac.mp4"
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_011011_xcLAYott9s4.mp4"
     },
     {
-      "title": "live_20261223_234537_p5RUWHXPJac",
-      "type": "live",
-      "date": "2026-12-24",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261224 004923 xcLAYott9s4",
+      "video_id": "",
+      "date": "1798084800",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_004923_xcLAYott9s4.mp4"
+    },
+    {
+      "title": "live 20261224 004059 zNErTYDby4k",
+      "video_id": "",
+      "date": "1798084662",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_004059_zNErTYDby4k.mp4"
+    },
+    {
+      "title": "live 20261224 003745 71c0jgPS7 Q",
+      "video_id": "",
+      "date": "1798084398",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_003745_71c0jgPS7_Q.mp4"
+    },
+    {
+      "title": "live 20261224 002921 297uU1m4SEA",
+      "video_id": "",
+      "date": "1798084328",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_002921_297uU1m4SEA.mp4"
+    },
+    {
+      "title": "live 20261224 002712 gBjDYKQidVU",
+      "video_id": "",
+      "date": "1798084078",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261224_002712_gBjDYKQidVU.mp4"
+    },
+    {
+      "title": "live 20261223 220751 p5RUWHXPJac",
+      "video_id": "",
+      "date": "1798084027",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261223_220751_p5RUWHXPJac.mp4"
+    },
+    {
+      "title": "live 20261223 234537 p5RUWHXPJac",
+      "video_id": "",
+      "date": "1798079380",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261223_234537_p5RUWHXPJac.mp4"
     },
     {
-      "title": "live_20261223_214408_UcARi2sucXo",
-      "type": "live",
-      "date": "2026-12-23",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261223 233917 p5RUWHXPJac",
+      "video_id": "",
+      "date": "1798078005",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261223_233917_p5RUWHXPJac.mp4"
+    },
+    {
+      "title": "live 20261223 214408 UcARi2sucXo",
+      "video_id": "",
+      "date": "1798064093",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261223_214408_UcARi2sucXo.mp4"
     },
     {
-      "title": "live_20261223_205820_tIgLqsWQ9JE",
-      "type": "live",
-      "date": "2026-12-23",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261223_205820_tIgLqsWQ9JE.mp4"
-    },
-    {
-      "title": "live_20261223_213342_tIgLqsWQ9JE",
-      "type": "live",
-      "date": "2026-12-23",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261223 213342 tIgLqsWQ9JE",
+      "video_id": "",
+      "date": "1798063143",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261223_213342_tIgLqsWQ9JE.mp4"
     },
     {
-      "title": "live_20261223_202051_iWERw78ZInY",
-      "type": "live",
-      "date": "2026-12-23",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261223 205820 tIgLqsWQ9JE",
+      "video_id": "",
+      "date": "1798063052",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261223_205820_tIgLqsWQ9JE.mp4"
+    },
+    {
+      "title": "live 20261223 202051 iWERw78ZInY",
+      "video_id": "",
+      "date": "1798060279",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261223_202051_iWERw78ZInY.mp4"
     },
     {
-      "title": "live_20261223_192433_fWxYR7szgkI",
-      "type": "live",
-      "date": "2026-12-23",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261223_192433_fWxYR7szgkI.mp4"
-    },
-    {
-      "title": "live_20261223_194045_fWxYR7szgkI",
-      "type": "live",
-      "date": "2026-12-23",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261223 194045 fWxYR7szgkI",
+      "video_id": "",
+      "date": "1798056535",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261223_194045_fWxYR7szgkI.mp4"
     },
     {
-      "title": "live_20261223_181523_HwjbaXuaExw",
-      "type": "live",
-      "date": "2026-12-23",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261223 192433 fWxYR7szgkI",
+      "video_id": "",
+      "date": "1798056270",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261223_192433_fWxYR7szgkI.mp4"
+    },
+    {
+      "title": "live 20261223 181523 HwjbaXuaExw",
+      "video_id": "",
+      "date": "1798052773",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261223_181523_HwjbaXuaExw.mp4"
     },
     {
-      "title": "live_20261223_075410_YL4lfsqwczk",
-      "type": "live",
-      "date": "2026-12-23",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261223 075410 YL4lfsqwczk",
+      "video_id": "",
+      "date": "1798019438",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261223_075410_YL4lfsqwczk.mp4"
     },
     {
-      "title": "live_20261223_043437_hJHDfXKNRB4",
-      "type": "live",
-      "date": "2026-12-23",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261223 043437 hJHDfXKNRB4",
+      "video_id": "",
+      "date": "1798012043",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261223_043437_hJHDfXKNRB4.mp4"
     },
     {
-      "title": "live_20261222_180619_ZPK_wUOku9A",
-      "type": "live",
-      "date": "2026-12-22",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261222 191222 ZPK wUOku9A",
+      "video_id": "",
+      "date": "1797983806",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261222_180619_ZPK_wUOku9A.mp4"
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261222_191222_ZPK_wUOku9A.mp4"
     },
     {
-      "title": "live_20261222_180829_ZPK_wUOku9A",
-      "type": "live",
-      "date": "2026-12-22",
-      "identifier": "SlobbyTaggart",
-      "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261222_180829_ZPK_wUOku9A.mp4"
-    },
-    {
-      "title": "live_20261222_185923_ZPK_wUOku9A",
-      "type": "live",
-      "date": "2026-12-22",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261222 185923 ZPK wUOku9A",
+      "video_id": "",
+      "date": "1797982669",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
       "file_url": "https://archive.org/download/SlobbyTaggart/live_20261222_185923_ZPK_wUOku9A.mp4"
     },
     {
-      "title": "live_20261222_191222_ZPK_wUOku9A",
-      "type": "live",
-      "date": "2026-12-22",
-      "identifier": "SlobbyTaggart",
+      "title": "live 20261222 180829 ZPK wUOku9A",
+      "video_id": "",
+      "date": "1797980285",
       "archive_url": "https://archive.org/details/SlobbyTaggart",
-      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261222_191222_ZPK_wUOku9A.mp4"
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261222_180829_ZPK_wUOku9A.mp4"
+    },
+    {
+      "title": "live 20261222 180619 ZPK wUOku9A",
+      "video_id": "",
+      "date": "1797975464",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261222_180619_ZPK_wUOku9A.mp4"
+    },
+    {
+      "title": "live 20261222 011938 FoFf1kES8kQ",
+      "video_id": "",
+      "date": "1797945711",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261222_011938_FoFf1kES8kQ.mp4"
+    },
+    {
+      "title": "live 20261222 010745 FoFf1kES8kQ",
+      "video_id": "",
+      "date": "1797942088",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261222_010745_FoFf1kES8kQ.mp4"
+    },
+    {
+      "title": "live 20261222 000927 FoFf1kES8kQ",
+      "video_id": "",
+      "date": "1797939467",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261222_000927_FoFf1kES8kQ.mp4"
+    },
+    {
+      "title": "live 20261221 184715 YUryk-EDAdg",
+      "video_id": "",
+      "date": "1797933520",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261221_184715_YUryk-EDAdg.mp4"
+    },
+    {
+      "title": "live 20261221 192822 YUryk-EDAdg",
+      "video_id": "",
+      "date": "1797920471",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261221_192822_YUryk-EDAdg.mp4"
+    },
+    {
+      "title": "live 20261221 190644 YUryk-EDAdg",
+      "video_id": "",
+      "date": "1797910290",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261221_190644_YUryk-EDAdg.mp4"
+    },
+    {
+      "title": "live 20261221 002526 wQTFlM1qjuU",
+      "video_id": "",
+      "date": "1797836127",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261221_002526_wQTFlM1qjuU.mp4"
+    },
+    {
+      "title": "live 20261220 222653 wQTFlM1qjuU",
+      "video_id": "",
+      "date": "1797835393",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261220_222653_wQTFlM1qjuU.mp4"
+    },
+    {
+      "title": "live 20261220 230750 wQTFlM1qjuU",
+      "video_id": "",
+      "date": "1797826638",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261220_230750_wQTFlM1qjuU.mp4"
+    },
+    {
+      "title": "live 20261220 223530 wQTFlM1qjuU",
+      "video_id": "",
+      "date": "1797823553",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261220_223530_wQTFlM1qjuU.mp4"
+    },
+    {
+      "title": "live 20261220 184308 OFokhZdrQhg",
+      "video_id": "",
+      "date": "1797793274",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261220_184308_OFokhZdrQhg.mp4"
+    },
+    {
+      "title": "live 20261220 183222 OFokhZdrQhg",
+      "video_id": "",
+      "date": "1797792523",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261220_183222_OFokhZdrQhg.mp4"
+    },
+    {
+      "title": "live 20261220 181824 OFokhZdrQhg",
+      "video_id": "",
+      "date": "1797791732",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261220_181824_OFokhZdrQhg.mp4"
+    },
+    {
+      "title": "live 20261220 170820 OFokhZdrQhg",
+      "video_id": "",
+      "date": "1797791009",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261220_170820_OFokhZdrQhg.mp4"
+    },
+    {
+      "title": "live 20261220 034447 OWfAbzzJb6s",
+      "video_id": "",
+      "date": "1797739908",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261220_034447_OWfAbzzJb6s.mp4"
+    },
+    {
+      "title": "live 20261220 030602 OWfAbzzJb6s",
+      "video_id": "",
+      "date": "1797738946",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261220_030602_OWfAbzzJb6s.mp4"
+    },
+    {
+      "title": "live 20261220 024219 OWfAbzzJb6s",
+      "video_id": "",
+      "date": "1797738816",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261220_024219_OWfAbzzJb6s.mp4"
+    },
+    {
+      "title": "live 20261220 012838 C73wu1a705o",
+      "video_id": "",
+      "date": "1797736394",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261220_012838_C73wu1a705o.mp4"
+    },
+    {
+      "title": "live 20261220 005511 C73wu1a705o",
+      "video_id": "",
+      "date": "1797735593",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261220_005511_C73wu1a705o.mp4"
+    },
+    {
+      "title": "live 20261220 004216 C73wu1a705o",
+      "video_id": "",
+      "date": "1797734703",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261220_004216_C73wu1a705o.mp4"
+    },
+    {
+      "title": "live 20261219 224613 uxWKwhn0OeA",
+      "video_id": "",
+      "date": "1797721948",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261219_224613_uxWKwhn0OeA.mp4"
+    },
+    {
+      "title": "live 20261219 174051 txxJbwZA3h8",
+      "video_id": "",
+      "date": "1797718845",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261219_174051_txxJbwZA3h8.mp4"
+    },
+    {
+      "title": "live 20261219 173108 txxJbwZA3h8",
+      "video_id": "",
+      "date": "1797716191",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261219_173108_txxJbwZA3h8.mp4"
+    },
+    {
+      "title": "live 20261219 171351 txxJbwZA3h8",
+      "video_id": "",
+      "date": "1797713764",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261219_171351_txxJbwZA3h8.mp4"
+    },
+    {
+      "title": "live 20261219 170302 txxJbwZA3h8",
+      "video_id": "",
+      "date": "1797710889",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261219_170302_txxJbwZA3h8.mp4"
+    },
+    {
+      "title": "live 20261219 015121 w 76hdWMGto",
+      "video_id": "",
+      "date": "1797646664",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261219_015121_w_76hdWMGto.mp4"
+    },
+    {
+      "title": "live 20261219 005025 jQ1h-xcUOec",
+      "video_id": "",
+      "date": "1797642673",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261219_005025_jQ1h-xcUOec.mp4"
+    },
+    {
+      "title": "live 20261218 214112 djW4HpDyi2E",
+      "video_id": "",
+      "date": "1797641008",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261218_214112_djW4HpDyi2E.mp4"
+    },
+    {
+      "title": "live 20261218 205526 djW4HpDyi2E",
+      "video_id": "",
+      "date": "1797640932",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261218_205526_djW4HpDyi2E.mp4"
+    },
+    {
+      "title": "live 20261218 201000 djW4HpDyi2E",
+      "video_id": "",
+      "date": "1797638487",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261218_201000_djW4HpDyi2E.mp4"
+    },
+    {
+      "title": "live 20261218 200642 djW4HpDyi2E",
+      "video_id": "",
+      "date": "1797633493",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261218_200642_djW4HpDyi2E.mp4"
+    },
+    {
+      "title": "live 20261218 074505 wySdvOeI7wE",
+      "video_id": "",
+      "date": "1797627255",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261218_074505_wySdvOeI7wE.mp4"
+    },
+    {
+      "title": "live 20261218 061709 quoT BUjV5g",
+      "video_id": "",
+      "date": "1797627113",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261218_061709_quoT_BUjV5g.mp4"
+    },
+    {
+      "title": "live 20261218 024522 Ps938YkTflc",
+      "video_id": "",
+      "date": "1797626055",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261218_024522_Ps938YkTflc.mp4"
+    },
+    {
+      "title": "live 20261217 180754 p2-60TJG6IU",
+      "video_id": "",
+      "date": "1797622702",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261217_180754_p2-60TJG6IU.mp4"
+    },
+    {
+      "title": "live 20261217 163456 6qooicdUSiE",
+      "video_id": "",
+      "date": "1797620986",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261217_163456_6qooicdUSiE.mp4"
+    },
+    {
+      "title": "live 20261216 163733 4y3YNi8jGqY",
+      "video_id": "",
+      "date": "1797617807",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261216_163733_4y3YNi8jGqY.mp4"
+    },
+    {
+      "title": "live 20261216 022919 iXtDrgoKy4s",
+      "video_id": "",
+      "date": "1797615503",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261216_022919_iXtDrgoKy4s.mp4"
+    },
+    {
+      "title": "live 20261216 022249 iXtDrgoKy4s",
+      "video_id": "",
+      "date": "1797613338",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261216_022249_iXtDrgoKy4s.mp4"
+    },
+    {
+      "title": "live 20261216 020953 iXtDrgoKy4s",
+      "video_id": "",
+      "date": "1797610096",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261216_020953_iXtDrgoKy4s.mp4"
+    },
+    {
+      "title": "live 20261215 230805 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797608293",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_230805_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261215 230136 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797607084",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_230136_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261217 024334 Q9AO-EskoFg",
+      "video_id": "",
+      "date": "1797605556",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261217_024334_Q9AO-EskoFg.mp4"
+    },
+    {
+      "title": "live 20261217 015359 9DF1FI Z3cs",
+      "video_id": "",
+      "date": "1797605471",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261217_015359_9DF1FI_Z3cs.mp4"
+    },
+    {
+      "title": "live 20261217 004706 PVH XgUm3co",
+      "video_id": "",
+      "date": "1797604424",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261217_004706_PVH_XgUm3co.mp4"
+    },
+    {
+      "title": "live 20261217 001018 PVH XgUm3co",
+      "video_id": "",
+      "date": "1797600376",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261217_001018_PVH_XgUm3co.mp4"
+    },
+    {
+      "title": "live 20261216 234734  mR7GjVrk8E",
+      "video_id": "",
+      "date": "1797597783",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261216_234734__mR7GjVrk8E.mp4"
+    },
+    {
+      "title": "live 20261216 234524 06IA5qx TjM",
+      "video_id": "",
+      "date": "1797597068",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261216_234524_06IA5qx_TjM.mp4"
+    },
+    {
+      "title": "live 20261216 221440 wrKBUJ5 2xE",
+      "video_id": "",
+      "date": "1797597054",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261216_221440_wrKBUJ5_2xE.mp4"
+    },
+    {
+      "title": "live 20261216 210524 NJklbZ-tQf4",
+      "video_id": "",
+      "date": "1797597041",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261216_210524_NJklbZ-tQf4.mp4"
+    },
+    {
+      "title": "live 20261216 200348 NJklbZ-tQf4",
+      "video_id": "",
+      "date": "1797596032",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261216_200348_NJklbZ-tQf4.mp4"
+    },
+    {
+      "title": "live 20261216 183622 kzth4LI3Tf4",
+      "video_id": "",
+      "date": "1797595141",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261216_183622_kzth4LI3Tf4.mp4"
+    },
+    {
+      "title": "live 20261216 172923 BfKk7DvpA0I",
+      "video_id": "",
+      "date": "1797592145",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261216_172923_BfKk7DvpA0I.mp4"
+    },
+    {
+      "title": "live 20261216 153802 Hl6O1DGDqZU",
+      "video_id": "",
+      "date": "1797590961",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261216_153802_Hl6O1DGDqZU.mp4"
+    },
+    {
+      "title": "live 20261216 030558 iXtDrgoKy4s",
+      "video_id": "",
+      "date": "1797589243",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261216_030558_iXtDrgoKy4s.mp4"
+    },
+    {
+      "title": "live 20261216 025719 iXtDrgoKy4s",
+      "video_id": "",
+      "date": "1797589182",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261216_025719_iXtDrgoKy4s.mp4"
+    },
+    {
+      "title": "live 20261216 025259 iXtDrgoKy4s",
+      "video_id": "",
+      "date": "1797588464",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261216_025259_iXtDrgoKy4s.mp4"
+    },
+    {
+      "title": "live 20261216 024530 iXtDrgoKy4s",
+      "video_id": "",
+      "date": "1797587750",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261216_024530_iXtDrgoKy4s.mp4"
+    },
+    {
+      "title": "live 20261216 023337 iXtDrgoKy4s",
+      "video_id": "",
+      "date": "1797586881",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261216_023337_iXtDrgoKy4s.mp4"
+    },
+    {
+      "title": "live 20261216 023127 iXtDrgoKy4s",
+      "video_id": "",
+      "date": "1797584288",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261216_023127_iXtDrgoKy4s.mp4"
+    },
+    {
+      "title": "live 20261216 022459 iXtDrgoKy4s",
+      "video_id": "",
+      "date": "1797579052",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261216_022459_iXtDrgoKy4s.mp4"
+    },
+    {
+      "title": "live 20261216 021620 iXtDrgoKy4s",
+      "video_id": "",
+      "date": "1797576665",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261216_021620_iXtDrgoKy4s.mp4"
+    },
+    {
+      "title": "live 20261216 020432 iXtDrgoKy4s",
+      "video_id": "",
+      "date": "1797574434",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261216_020432_iXtDrgoKy4s.mp4"
+    },
+    {
+      "title": "live 20261216 015658 iXtDrgoKy4s",
+      "video_id": "",
+      "date": "1797572633",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261216_015658_iXtDrgoKy4s.mp4"
+    },
+    {
+      "title": "live 20261216 014925 iXtDrgoKy4s",
+      "video_id": "",
+      "date": "1797570450",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261216_014925_iXtDrgoKy4s.mp4"
+    },
+    {
+      "title": "live 20261216 014356 iXtDrgoKy4s",
+      "video_id": "",
+      "date": "1797564787",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261216_014356_iXtDrgoKy4s.mp4"
+    },
+    {
+      "title": "live 20261216 013832 iXtDrgoKy4s",
+      "video_id": "",
+      "date": "1797562196",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261216_013832_iXtDrgoKy4s.mp4"
+    },
+    {
+      "title": "live 20261216 013622 iXtDrgoKy4s",
+      "video_id": "",
+      "date": "1797559482",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261216_013622_iXtDrgoKy4s.mp4"
+    },
+    {
+      "title": "live 20261215 235647 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797553814",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_235647_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261215 235016 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797553757",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_235016_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261215 234555 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797553322",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_234555_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261215 233505 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797552732",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_233505_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261215 233044 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797551254",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_233044_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261215 232835 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797550575",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_232835_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261215 232104 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797549832",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_232104_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261215 231434 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797548780",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_231434_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261215 225714 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797547598",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_225714_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261215 225358 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797539155",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_225358_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261215 225147 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797537260",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_225147_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261215 224831 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797531291",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_224831_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261215 224303 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797528778",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_224303_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261215 222645 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797526488",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_222645_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261215 221903 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797523408",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_221903_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261215 221026 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797521047",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_221026_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261215 221441 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797473851",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_221441_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261215 215615 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797458655",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_215615_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261215 215054 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797455042",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_215054_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261215 214844 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797452006",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_214844_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261215 214318 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797444647",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_214318_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261215 213547 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797440492",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_213547_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261215 213127 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797436232",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_213127_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261215 211934 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797375395",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_211934_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261215 211410 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797375309",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_211410_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261215 210524 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797375134",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_210524_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261215 210107 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797374791",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_210107_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261215 205542 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797374300",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_205542_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261215 205229 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797373633",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_205229_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261215 205019 46H9dBmrZP8",
+      "video_id": "",
+      "date": "1797372125",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_205019_46H9dBmrZP8.mp4"
+    },
+    {
+      "title": "live 20261215 174954 l-6qys3V1gk",
+      "video_id": "",
+      "date": "1797361342",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_174954_l-6qys3V1gk.mp4"
+    },
+    {
+      "title": "live 20261215 164345 l-6qys3V1gk",
+      "video_id": "",
+      "date": "1797359657",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_164345_l-6qys3V1gk.mp4"
+    },
+    {
+      "title": "live 20261215 173129 l-6qys3V1gk",
+      "video_id": "",
+      "date": "1797358364",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_173129_l-6qys3V1gk.mp4"
+    },
+    {
+      "title": "live 20261215 162656 kABEgpctcRU",
+      "video_id": "",
+      "date": "1797353300",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_162656_kABEgpctcRU.mp4"
+    },
+    {
+      "title": "live 20261215 151551 eGtmPkM1NQw",
+      "video_id": "",
+      "date": "1797350331",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_151551_eGtmPkM1NQw.mp4"
+    },
+    {
+      "title": "live 20261215 041113 ZJNJwcem1Xk",
+      "video_id": "",
+      "date": "1797310839",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_041113_ZJNJwcem1Xk.mp4"
+    },
+    {
+      "title": "live 20261215 035251 ZJNJwcem1Xk",
+      "video_id": "",
+      "date": "1797310268",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_035251_ZJNJwcem1Xk.mp4"
+    },
+    {
+      "title": "live 20261215 025847 JQVjk0ZyOPk",
+      "video_id": "",
+      "date": "1797304493",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_025847_JQVjk0ZyOPk.mp4"
+    },
+    {
+      "title": "live 20261215 025438 JQVjk0ZyOPk",
+      "video_id": "",
+      "date": "1797303669",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_025438_JQVjk0ZyOPk.mp4"
+    },
+    {
+      "title": "live 20261215 024748 JQVjk0ZyOPk",
+      "video_id": "",
+      "date": "1797303644",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261215_024748_JQVjk0ZyOPk.mp4"
+    },
+    {
+      "title": "Where they started they followed us here #scammers [E1D3KXrhr0s].ia",
+      "video_id": "E1D3KXrhr0s",
+      "date": "1797289958",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/Where%20they%20started%20they%20followed%20us%20here%20%23scammers%20%5BE1D3KXrhr0s%5D.ia.mp4"
+    },
+    {
+      "title": "Wat Sirindhorn Wararam Phu Phrao Aka Glow In The Dark Temple Thailand [PvIQPdRqpGg].ia",
+      "video_id": "PvIQPdRqpGg",
+      "date": "1797289878",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/Wat%20Sirindhorn%20Wararam%20Phu%20Phrao%20Aka%20Glow%20In%20The%20Dark%20Temple%20Thailand%20%5BPvIQPdRqpGg%5D.ia.mp4"
+    },
+    {
+      "title": "Tourist decline in Thailand #Tourism #Thailand #Travel #Economy [ZldTAZBdLI0].ia",
+      "video_id": "ZldTAZBdLI0",
+      "date": "1797289729",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/Tourist%20decline%20in%20Thailand%20%23Tourism%20%23Thailand%20%23Travel%20%23Economy%20%5BZldTAZBdLI0%5D.ia.mp4"
+    },
+    {
+      "title": "This temple wasn't easy to get to far north of Thailand..aka glow in the dark temple #temple [oT qchR66so].ia",
+      "video_id": "oT_qchR66so",
+      "date": "1797289298",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/This%20temple%20wasn%27t%20easy%20to%20get%20to%20far%20north%20of%20Thailand..aka%20glow%20in%20the%20dark%20temple%20%23temple%20%5BoT_qchR66so%5D.ia.mp4"
+    },
+    {
+      "title": "Robby Taggart is live 2026-12-14 0952 - 2026-12-14 09-52 [ cjC5BJtjhU].ia",
+      "video_id": "_cjC5BJtjhU",
+      "date": "1797289247",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/Robby%20Taggart%20is%20live%202026-12-14%200952%20-%202026-12-14%2009-52%20%5B_cjC5BJtjhU%5D.ia.mp4"
+    },
+    {
+      "title": "Robby Taggart is live - 2026-12-14 09-39 [jmH454kFGHE].ia",
+      "video_id": "jmH454kFGHE",
+      "date": "1797285695",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/Robby%20Taggart%20is%20live%20-%202026-12-14%2009-39%20%5BjmH454kFGHE%5D.ia.mp4"
+    },
+    {
+      "title": "Robby Taggart is live - 2026-12-13 22-00 [VgBZvZLJDjY].ia",
+      "video_id": "VgBZvZLJDjY",
+      "date": "1797285683",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/Robby%20Taggart%20is%20live%20-%202026-12-13%2022-00%20%5BVgBZvZLJDjY%5D.ia.mp4"
+    },
+    {
+      "title": "Robby Taggart is live - 2026-12-13 20-01 [h-0XRG8Z2gs].ia",
+      "video_id": "h-0XRG8Z2gs",
+      "date": "1797285550",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/Robby%20Taggart%20is%20live%20-%202026-12-13%2020-01%20%5Bh-0XRG8Z2gs%5D.ia.mp4"
+    },
+    {
+      "title": "Robby Taggart is live - 2026-12-12 19-52 [UfakO8YTRd0].ia",
+      "video_id": "UfakO8YTRd0",
+      "date": "1797283755",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/Robby%20Taggart%20is%20live%20-%202026-12-12%2019-52%20%5BUfakO8YTRd0%5D.ia.mp4"
+    },
+    {
+      "title": "Robby Taggart is live - 2026-12-12 11-14 [ZaJ17OtZ5 8].ia",
+      "video_id": "ZaJ17OtZ5_8",
+      "date": "1797278939",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/Robby%20Taggart%20is%20live%20-%202026-12-12%2011-14%20%5BZaJ17OtZ5_8%5D.ia.mp4"
+    },
+    {
+      "title": "Oh it works [7214Ha AFyI].ia",
+      "video_id": "7214Ha_AFyI",
+      "date": "1797276580",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/Oh%20it%20works%20%5B7214Ha_AFyI%5D.ia.mp4"
+    },
+    {
+      "title": "JUST THE TWO OF US [IYG0aAb0uMA].ia",
+      "video_id": "IYG0aAb0uMA",
+      "date": "1797276470",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/JUST%20THE%20TWO%20OF%20US%20%5BIYG0aAb0uMA%5D.ia.mp4"
+    },
+    {
+      "title": "Highlight 3236 – 3736 from Robby Taggart is live [MYqVZleAZcw].ia",
+      "video_id": "MYqVZleAZcw",
+      "date": "1797276182",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/Highlight%203236%20%E2%80%93%203736%20from%20Robby%20Taggart%20is%20live%20%5BMYqVZleAZcw%5D.ia.mp4"
+    },
+    {
+      "title": "22 January 2026 [bNmycFvciWA].ia",
+      "video_id": "bNmycFvciWA",
+      "date": "1797275955",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/22%20January%202026%20%5BbNmycFvciWA%5D.ia.mp4"
+    },
+    {
+      "title": "Robby Taggart is live - 2026-12-13 17-37 [TwRj6laadfA]",
+      "video_id": "TwRj6laadfA",
+      "date": "1797267138",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/Robby%20Taggart%20is%20live%20-%202026-12-13%2017-37%20%5BTwRj6laadfA%5D.mp4"
+    },
+    {
+      "title": "Robby Taggart is live 2026-12-14 0952 - 2026-12-14 09-52 [ cjC5BJtjhU]",
+      "video_id": "_cjC5BJtjhU",
+      "date": "1797265332",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/Robby%20Taggart%20is%20live%202026-12-14%200952%20-%202026-12-14%2009-52%20%5B_cjC5BJtjhU%5D.mp4"
+    },
+    {
+      "title": "Robby Taggart is live - 2026-12-12 11-14 [ZaJ17OtZ5 8]",
+      "video_id": "ZaJ17OtZ5_8",
+      "date": "1797260607",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/Robby%20Taggart%20is%20live%20-%202026-12-12%2011-14%20%5BZaJ17OtZ5_8%5D.mp4"
+    },
+    {
+      "title": "Robby Taggart is live - 2026-12-12 14-22 [GvbclsRDETI]",
+      "video_id": "GvbclsRDETI",
+      "date": "1797259902",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/Robby%20Taggart%20is%20live%20-%202026-12-12%2014-22%20%5BGvbclsRDETI%5D.mp4"
+    },
+    {
+      "title": "Robby Taggart is live - 2026-12-12 19-52 [UfakO8YTRd0]",
+      "video_id": "UfakO8YTRd0",
+      "date": "1797259877",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/Robby%20Taggart%20is%20live%20-%202026-12-12%2019-52%20%5BUfakO8YTRd0%5D.mp4"
+    },
+    {
+      "title": "Robby Taggart is live - 2026-12-13 13-25 [0oU3cSlf3ZU]",
+      "video_id": "0oU3cSlf3ZU",
+      "date": "1797259208",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/Robby%20Taggart%20is%20live%20-%202026-12-13%2013-25%20%5B0oU3cSlf3ZU%5D.mp4"
+    },
+    {
+      "title": "Robby Taggart is live - 2026-12-14 09-39 [jmH454kFGHE]",
+      "video_id": "jmH454kFGHE",
+      "date": "1797259182",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/Robby%20Taggart%20is%20live%20-%202026-12-14%2009-39%20%5BjmH454kFGHE%5D.mp4"
+    },
+    {
+      "title": "Robby Taggart is live - 2026-12-13 20-01 [h-0XRG8Z2gs]",
+      "video_id": "h-0XRG8Z2gs",
+      "date": "1797259165",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/Robby%20Taggart%20is%20live%20-%202026-12-13%2020-01%20%5Bh-0XRG8Z2gs%5D.mp4"
+    },
+    {
+      "title": "Robby Taggart is live - 2026-12-13 22-00 [VgBZvZLJDjY]",
+      "video_id": "VgBZvZLJDjY",
+      "date": "1797258666",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/Robby%20Taggart%20is%20live%20-%202026-12-13%2022-00%20%5BVgBZvZLJDjY%5D.mp4"
+    },
+    {
+      "title": "Wat Sirindhorn Wararam Phu Phrao Aka Glow In The Dark Temple Thailand [PvIQPdRqpGg]",
+      "video_id": "PvIQPdRqpGg",
+      "date": "1797258650",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/Wat%20Sirindhorn%20Wararam%20Phu%20Phrao%20Aka%20Glow%20In%20The%20Dark%20Temple%20Thailand%20%5BPvIQPdRqpGg%5D.mp4"
+    },
+    {
+      "title": "Tourist decline in Thailand #Tourism #Thailand #Travel #Economy [ZldTAZBdLI0]",
+      "video_id": "ZldTAZBdLI0",
+      "date": "1797258632",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/Tourist%20decline%20in%20Thailand%20%23Tourism%20%23Thailand%20%23Travel%20%23Economy%20%5BZldTAZBdLI0%5D.mp4"
+    },
+    {
+      "title": "FULL VIDEO AI generated song writing they would never know #aivideo [J8lxZeiFssM]",
+      "video_id": "J8lxZeiFssM",
+      "date": "1797258508",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/FULL%20VIDEO%20AI%20generated%20song%20writing%20they%20would%20never%20know%20%23aivideo%20%5BJ8lxZeiFssM%5D.mp4"
+    },
+    {
+      "title": "22 January 2026 [bNmycFvciWA]",
+      "video_id": "bNmycFvciWA",
+      "date": "1797258500",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/22%20January%202026%20%5BbNmycFvciWA%5D.mp4"
+    },
+    {
+      "title": "Singers I've met and what they taught me [WW1V6HZPlL0]",
+      "video_id": "WW1V6HZPlL0",
+      "date": "1797258481",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/Singers%20I%27ve%20met%20and%20what%20they%20taught%20me%20%5BWW1V6HZPlL0%5D.mp4"
+    },
+    {
+      "title": "What does it mean to you #helpmemakethismakesense #youtube [HPqLPu3hRWw]",
+      "video_id": "HPqLPu3hRWw",
+      "date": "1797258462",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/What%20does%20it%20mean%20to%20you%20%23helpmemakethismakesense%20%23youtube%20%5BHPqLPu3hRWw%5D.mp4"
+    },
+    {
+      "title": "Everything we've been through [LlX7wG-mmiw]",
+      "video_id": "LlX7wG-mmiw",
+      "date": "1797258435",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/Everything%20we%27ve%20been%20through%20%5BLlX7wG-mmiw%5D.mp4"
+    },
+    {
+      "title": "#tiktok #youtubeshorts Thank you youtube [oThHMZ4LiOw]",
+      "video_id": "oThHMZ4LiOw",
+      "date": "1797258389",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/%23tiktok%20%23youtubeshorts%20Thank%20you%20youtube%20%5BoThHMZ4LiOw%5D.mp4"
+    },
+    {
+      "title": "#tiktok #youtubeshorts #youtube Thank you for my life back honestly [FVPpSvTK2p8]",
+      "video_id": "FVPpSvTK2p8",
+      "date": "1797258377",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/%23tiktok%20%23youtubeshorts%20%23youtube%20Thank%20you%20for%20my%20life%20back%20honestly%20%5BFVPpSvTK2p8%5D.mp4"
+    },
+    {
+      "title": "TO MY FANS ON TIKTOK & YOUTUBE [cZcgxuJl4rM]",
+      "video_id": "cZcgxuJl4rM",
+      "date": "1797258370",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/TO%20MY%20FANS%20ON%20TIKTOK%20%26%20YOUTUBE%20%5BcZcgxuJl4rM%5D.mp4"
+    },
+    {
+      "title": "JUST SHOW UP ITS THAT SIMPLE @garyvee #youtubemonetization [ 5Sb94Sibko]",
+      "video_id": "_5Sb94Sibko",
+      "date": "1797258355",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/JUST%20SHOW%20UP%20ITS%20THAT%20SIMPLE%20%40garyvee%20%23youtubemonetization%20%5B_5Sb94Sibko%5D.mp4"
+    },
+    {
+      "title": "Last years Predictions sure came true #predictions [ywKROy4JXEE]",
+      "video_id": "Predictions",
+      "date": "1797258335",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/Last%20years%20Predictions%20sure%20came%20true%20%23predictions%20%5BywKROy4JXEE%5D.mp4"
+    },
+    {
+      "title": "Highlight 3236 – 3736 from Robby Taggart is live [MYqVZleAZcw]",
+      "video_id": "MYqVZleAZcw",
+      "date": "1797258299",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/Highlight%203236%20%E2%80%93%203736%20from%20Robby%20Taggart%20is%20live%20%5BMYqVZleAZcw%5D.mp4"
+    },
+    {
+      "title": "JUST THE TWO OF US [IYG0aAb0uMA]",
+      "video_id": "IYG0aAb0uMA",
+      "date": "1797258243",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/JUST%20THE%20TWO%20OF%20US%20%5BIYG0aAb0uMA%5D.mp4"
+    },
+    {
+      "title": "This temple wasn't easy to get to far north of Thailand..aka glow in the dark temple #temple [oT qchR66so]",
+      "video_id": "oT_qchR66so",
+      "date": "1797258147",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/This%20temple%20wasn%27t%20easy%20to%20get%20to%20far%20north%20of%20Thailand..aka%20glow%20in%20the%20dark%20temple%20%23temple%20%5BoT_qchR66so%5D.mp4"
+    },
+    {
+      "title": "Where they started they followed us here #scammers [E1D3KXrhr0s]",
+      "video_id": "E1D3KXrhr0s",
+      "date": "1797258113",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/Where%20they%20started%20they%20followed%20us%20here%20%23scammers%20%5BE1D3KXrhr0s%5D.mp4"
+    },
+    {
+      "title": "Oh it works [7214Ha AFyI]",
+      "video_id": "7214Ha_AFyI",
+      "date": "1797258098",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/Oh%20it%20works%20%5B7214Ha_AFyI%5D.mp4"
+    },
+    {
+      "title": "HappyThaiSlobby.ia",
+      "video_id": "",
+      "date": "1796833837",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/HappyThaiSlobby.ia.mp4"
+    },
+    {
+      "title": "12.9.26SlobbysMasterPlantoFeltTrolls.ia",
+      "video_id": "",
+      "date": "1796833428",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/12.9.26SlobbysMasterPlantoFeltTrolls.ia.mp4"
+    },
+    {
+      "title": "12.8.26NewRulesAgain.ia",
+      "video_id": "",
+      "date": "1796832888",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/12.8.26NewRulesAgain.ia.mp4"
+    },
+    {
+      "title": "12.8.26NewRulesAgain",
+      "video_id": "",
+      "date": "1796828453",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/12.8.26NewRulesAgain.mp4"
+    },
+    {
+      "title": "12.9.26 SlobbyStartsLive&cant handle troll chat",
+      "video_id": "",
+      "date": "1796828097",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/12.9.26_SlobbyStartsLive%26cant_handle_troll_chat.mp4"
+    },
+    {
+      "title": "12.9.26SlobbysMasterPlantoFeltTrolls",
+      "video_id": "",
+      "date": "1796828004",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/12.9.26SlobbysMasterPlantoFeltTrolls.mp4"
+    },
+    {
+      "title": "HappyThaiSlobby",
+      "video_id": "",
+      "date": "1796827914",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/HappyThaiSlobby.mp4"
     }
   ],
   "archive_url": "https://archive.org/details/SlobbyTaggart"
