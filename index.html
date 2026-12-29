@@ -1,547 +1,276 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SLOBBY WATCH // THE ROT CHRONICLES ARCHIVE</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+  <meta name="theme-color" content="#100b1b" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg-void: #07050d;
-      --bg-panel: rgba(17, 12, 29, 0.9);
-      --bg-elevated: #1c1330;
-      --border-dim: #352459;
-      --robbie-purple: #8b3dff;
-      --robbie-plum: #c026d3;
-      --cyber-cyan: #22d3ee;
-      --cyber-glow: rgba(139, 61, 255, 0.28);
-      --live-green: #22c55e;
-      --live-glow: rgba(34, 197, 94, 0.35);
-      --offline-grey: #6b7280;
-      --text-primary: #f5f3ff;
-      --text-muted: #b7aed4;
-      --font-display: 'Archivo Black', Impact, sans-serif;
-      --font-body: 'Inter', system-ui, -apple-system, sans-serif;
-      --font-mono: 'JetBrains Mono', monospace;
+      --bg: #100b1b;
+      --panel: #1a1028;
+      --panel2: #211332;
+      --purple: #a855f7;
+      --pink: #f04ab8;
+      --cyan: #35e7ef;
+      --text: #f8efff;
+      --muted: #b9a8c9;
+      --line: rgba(190, 113, 255, .24);
+      --green: #54f59b;
+      --red: #ff5477;
+      --shadow: 0 0 28px rgba(168,85,247,.16);
     }
-
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
+    * { box-sizing: border-box; }
     body {
-      background-color: var(--bg-void);
-      background-image:
-        linear-gradient(rgba(34, 211, 238, 0.06) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(139, 61, 255, 0.07) 1px, transparent 1px),
-        radial-gradient(circle at 18% 0%, rgba(192, 38, 211, 0.22), transparent 42%),
-        radial-gradient(circle at 85% 12%, rgba(34, 211, 238, 0.16), transparent 45%);
-      background-size: 36px 36px, 36px 36px, 100% 100%, 100% 100%;
-      color: var(--text-primary);
-      font-family: var(--font-body);
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      overflow-x: hidden;
+      margin: 0; color: var(--text); background:
+        radial-gradient(ellipse at 15% 0%, rgba(168,85,247,.16), transparent 42%),
+        radial-gradient(ellipse at 90% 12%, rgba(53,231,239,.10), transparent 35%),
+        var(--bg);
+      font-family: Inter, sans-serif; min-height: 100vh;
     }
-
-    body::after {
-      content: "";
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      background: repeating-linear-gradient(to bottom, transparent 0px, transparent 3px, rgba(0, 0, 0, 0.18) 4px);
-      z-index: 9999;
+    a { color: var(--cyan); text-decoration: none; }
+    a:hover { color: #fff; }
+    .wrap { width: min(1180px, calc(100% - 32px)); margin: auto; }
+    header { padding: 26px 0 20px; border-bottom: 1px solid var(--line); }
+    .top { display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+    .brand { display:flex; align-items:center; gap:16px; min-width:0; }
+    .avatar {
+      width:76px; height:76px; object-fit:cover; border-radius:16px;
+      border:2px solid var(--cyan); box-shadow:0 0 22px rgba(53,231,239,.25);
     }
-
-    .cyber-strip {
-      height: 8px;
-      width: 100%;
-      background: linear-gradient(90deg, var(--robbie-purple), var(--robbie-plum), var(--cyber-cyan), var(--robbie-purple));
-      box-shadow: 0 0 16px var(--cyber-glow);
-    }
-
-    header {
-      background: rgba(13, 9, 24, 0.92);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border-dim);
-      padding: 16px 24px;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-
-    .header-inner {
-      max-width: 1500px;
-      margin: 0 auto;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-    }
-
-    .brand { display: flex; align-items: center; gap: 14px; }
-
-    .brand-avatar-wrap {
-      position: relative;
-      width: 52px;
-      height: 52px;
-      border-radius: 10px;
-      padding: 2px;
-      background: linear-gradient(135deg, var(--cyber-cyan), var(--robbie-purple), var(--robbie-plum));
-      box-shadow: 0 0 22px var(--cyber-glow);
-      flex-shrink: 0;
-    }
-
-    .brand-avatar {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      border-radius: 8px;
-      display: block;
-      background: var(--bg-elevated);
-    }
-
-    .brand-title {
-      font-family: var(--font-display);
-      font-size: clamp(1.2rem, 2.4vw, 1.65rem);
-      text-transform: uppercase;
-      letter-spacing: 0.03em;
-    }
-
-    .brand-title span {
-      color: var(--cyber-cyan);
-      text-shadow: 0 0 12px rgba(34, 211, 238, 0.35);
-    }
-
-    .brand-sub {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      color: var(--robbie-plum);
-      letter-spacing: 0.04em;
-      margin-top: 2px;
-    }
-
-    .sync-pill {
-      font-family: var(--font-mono);
-      font-size: 0.75rem;
-      color: var(--text-muted);
-      background: var(--bg-elevated);
-      border: 1px solid var(--border-dim);
-      padding: 8px 12px;
-      border-radius: 6px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .sync-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--offline-grey);
-      transition: all 0.2s ease;
-    }
-
-    .sync-dot.live {
-      background: var(--live-green);
-      box-shadow: 0 0 10px var(--live-green);
-    }
-
+    h1 { font: clamp(1.5rem, 4vw, 2.7rem)/.98 "Archivo Black", sans-serif; margin:0; letter-spacing:.02em; }
+    .tag { color:var(--cyan); font:700 .72rem "JetBrains Mono",monospace; letter-spacing:.15em; margin-top:8px; }
+    .actions { display:flex; gap:10px; flex-wrap:wrap; }
     .btn {
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      padding: 9px 14px;
-      border-radius: 6px;
-      border: 1px solid var(--border-dim);
-      background: var(--bg-elevated);
-      color: var(--text-primary);
-      cursor: pointer;
-      text-decoration: none;
-      transition: all 0.15s ease;
-      display: inline-block;
+      display:inline-flex; align-items:center; justify-content:center; min-height:42px;
+      padding:0 16px; border-radius:9px; font-weight:800; font-size:.82rem;
+      border:1px solid var(--line); background:var(--panel); color:var(--text);
     }
-
-    .btn:hover {
-      border-color: var(--cyber-cyan);
-      color: var(--cyber-cyan);
-    }
-
-    .btn-primary {
-      background: linear-gradient(135deg, var(--robbie-purple), var(--robbie-plum));
-      color: #ffffff;
-      border-color: var(--robbie-plum);
-    }
-
-    .btn-primary:hover {
-      filter: brightness(1.12);
-      color: #ffffff;
-    }
-
-    main {
-      max-width: 1500px;
-      width: 100%;
-      margin: 0 auto;
-      padding: 24px;
-      flex: 1;
-    }
-
-    .status-banner {
-      background: var(--bg-panel);
-      border: 1px solid var(--border-dim);
-      border-left: 5px solid var(--offline-grey);
-      border-radius: 10px;
-      padding: 18px 22px;
-      margin-bottom: 24px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
-      transition: all 0.2s ease;
-    }
-
-    .status-banner.is-live {
-      border-left-color: var(--live-green);
-      box-shadow: 0 0 32px var(--live-glow);
-    }
-
-    .status-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-family: var(--font-mono);
-      font-size: 0.75rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      padding: 4px 10px;
-      border-radius: 4px;
-      background: rgba(107, 114, 128, 0.22);
-      color: #9ca3af;
-      margin-bottom: 8px;
-    }
-
-    .status-banner.is-live .status-badge {
-      background: rgba(34, 197, 94, 0.2);
-      color: var(--live-green);
-    }
-
-    .status-headline { font-size: 1.25rem; font-weight: 800; }
-    .status-detail { color: var(--text-muted); font-size: 0.9rem; margin-top: 4px; }
-
-    .live-stage {
-      display: none;
-      margin-bottom: 32px;
-      grid-template-columns: minmax(0, 1fr) 360px;
-      gap: 16px;
-    }
-
-    .live-stage.active { display: grid; }
-
-    @media (max-width: 1050px) {
-      .live-stage.active { grid-template-columns: 1fr; }
-    }
-
-    .offline-box {
-      background: var(--bg-panel);
-      border: 1px solid var(--border-dim);
-      border-radius: 10px;
-      padding: 36px 24px;
-      margin-bottom: 32px;
-      text-align: center;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 14px;
-    }
-
-    .offline-box.hidden { display: none; }
-
-    .panel {
-      background: var(--bg-panel);
-      border: 1px solid var(--border-dim);
-      border-radius: 10px;
-      overflow: hidden;
-    }
-
-    .panel-head {
-      padding: 10px 16px;
-      background: var(--bg-elevated);
-      border-bottom: 1px solid var(--border-dim);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-      font-weight: 700;
-    }
-
-    .aspect-16-9 {
-      position: relative;
-      width: 100%;
-      padding-top: 56.25%;
-      background: #000;
-    }
-
-    .aspect-16-9 iframe {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      border: 0;
-    }
-
-    .chat-box iframe {
-      width: 100%;
-      height: 540px;
-      border: 0;
-      background: #090612;
-    }
-
-    .vod-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-      gap: 18px;
-      margin-top: 14px;
-    }
-
+    .btn.primary { color:#100b1b; background:linear-gradient(100deg,var(--cyan),#a4fbff); border:0; }
+    .btn.donate { background:linear-gradient(100deg,#9d45f5,#ef45b5); border:0; }
+    main { padding:28px 0 60px; }
+    .section-title { display:flex; align-items:center; justify-content:space-between; gap:12px; margin:0 0 14px; }
+    h2 { font:1.35rem "Archivo Black",sans-serif; margin:0; }
+    .eyebrow { color:var(--muted); font: .72rem "JetBrains Mono",monospace; letter-spacing:.08em; }
+    .panel { background:linear-gradient(145deg,rgba(34,19,51,.96),rgba(23,14,35,.96)); border:1px solid var(--line); border-radius:16px; box-shadow:var(--shadow); }
+    .live-panel { padding:18px; margin-bottom:30px; }
+    .live-head { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:14px; }
+    .live-state { display:inline-flex; align-items:center; gap:8px; font:700 .75rem "JetBrains Mono",monospace; color:var(--muted); }
+    .dot { width:9px; height:9px; border-radius:50%; background:var(--red); box-shadow:0 0 12px currentColor; }
+    .dot.live { background:var(--green); color:var(--green); }
+    .live-grid { display:grid; grid-template-columns:minmax(0, 1.7fr) minmax(260px, .8fr); gap:14px; }
+    .video-frame { aspect-ratio:16/9; background:#08060d; border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+    iframe { width:100%; height:100%; border:0; }
+    .offline { display:flex; height:100%; align-items:center; justify-content:center; text-align:center; padding:20px; color:var(--muted); font: .85rem "JetBrains Mono",monospace; }
+    .chat-frame { min-height:100%; aspect-ratio: 4/5; background:#08060d; border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+    .live-meta { display:flex; justify-content:space-between; gap:12px; align-items:center; flex-wrap:wrap; margin-top:12px; }
+    #live-title { font-weight:700; }
+    .links { display:flex; gap:14px; font: .75rem "JetBrains Mono",monospace; }
+    .archive-section { margin-top:32px; }
+    .archive-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:13px; }
     .vod-card {
-      background: var(--bg-panel);
-      border: 1px solid var(--border-dim);
-      border-radius: 10px;
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
+      display:block; padding:16px; min-height:116px; color:var(--text);
+      background:linear-gradient(145deg,var(--panel2),var(--panel));
+      border:1px solid var(--line); border-radius:12px; transition:.18s ease;
     }
-
-    .vod-title { font-weight: 700; font-size: 1rem; }
-    .vod-date { font-family: var(--font-mono); font-size: 0.75rem; color: var(--cyber-cyan); }
-
-    footer {
-      border-top: 1px solid var(--border-dim);
-      background: var(--bg-panel);
-      padding: 16px 24px;
-      text-align: center;
-      font-family: var(--font-mono);
-      font-size: 0.75rem;
-      color: var(--text-muted);
+    .vod-card:hover { transform:translateY(-2px); border-color:var(--cyan); box-shadow:0 0 18px rgba(53,231,239,.12); color:#fff; }
+    .vod-title { font-weight:800; line-height:1.35; overflow-wrap:anywhere; }
+    .vod-date { color:var(--muted); font: .68rem "JetBrains Mono",monospace; margin-top:12px; }
+    .empty { padding:24px; text-align:center; color:var(--muted); border:1px dashed var(--line); border-radius:12px; }
+    footer { padding:20px 0 34px; color:var(--muted); border-top:1px solid var(--line); font:.68rem "JetBrains Mono",monospace; text-align:center; }
+    @media(max-width:760px) {
+      .live-grid { grid-template-columns:1fr; }
+      .chat-frame { aspect-ratio:16/9; }
+      .avatar { width:60px; height:60px; }
     }
   </style>
 </head>
 <body>
-  <div class="cyber-strip"></div>
-
   <header>
-    <div class="header-inner">
+    <div class="wrap top">
       <div class="brand">
-        <div class="brand-avatar-wrap">
-          <img
-            id="brand-avatar"
-            class="brand-avatar"
-            src="./PFP.png"
-            alt="The Rot Chronicles Avatar"
-            onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2264%22 height=%2264%22><rect width=%2264%22 height=%2264%22 fill=%22%232b164c%22/><text x=%2250%25%22 y=%2256%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%2322d3ee%22 font-family=%22monospace%22 font-size=%2220%22 font-weight=%22bold%22>RC</text></svg>'"
-          />
-        </div>
+        <img class="avatar" src="./PFP.png" alt="Slobby Watch avatar" onerror="this.style.display='none'">
         <div>
-          <div class="brand-title">SLOBBY <span>WATCH</span></div>
-          <div class="brand-sub">// THE ROT CHRONICLES • Welcome: We encourage you to get all your Slobby Slop from the archive and to Watch Slobby Watch Live here!. Please report all bugs, suggestions, missing media and requests to join the discord to famished_troll@proton.me </div>
+          <h1>SLOBBY WATCH LIVE</h1>
+          <div class="tag">THE ROT CHRONICLES // LIVE + ARCHIVE</div>
         </div>
       </div>
-
-      <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
-        <div class="sync-pill">
-          <span id="sync-dot" class="sync-dot"></span>
-          <span id="last-checked">LAST CHECK: WAITING...</span>
-        </div>
-        <a
-          id="archive-btn"
-          class="btn btn-primary"
-          href="https://archive.org/details/SlobbyTaggart"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Archive
-        </a>
-        <a
-          class="btn"
-          href="https://www.paypal.com/ncp/payment/56HVKW5MZCCE2"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-         Donate ❤️
-        </a>
-        <a
-          class="btn btn-primary"
-          href="https://www.youtube.com/@The_Rot_Chronicles"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Subscribe to The Rot Chronicles
-        </a>
-      </div>
+      <nav class="actions" aria-label="Main links">
+        <a class="btn primary" href="https://www.youtube.com/@The_Rot_Chronicles" target="_blank" rel="noopener">SUBSCRIBE</a>
+        <a class="btn donate" href="https://www.paypal.com/ncp/payment/56HVKW5MZCCE2" target="_blank" rel="noopener">DONATE</a>
+      </nav>
     </div>
   </header>
 
-  <main>
-    <section id="status-banner" class="status-banner">
-      <div>
-        <div class="status-badge">
-          <span id="status-label">OFFLINE</span>
-        </div>
-        <div id="status-headline" class="status-headline">Loading monitor state...</div>
-        <div id="status-detail" class="status-detail">Reading latest check from status.json.</div>
+  <main class="wrap">
+    <section class="live-panel panel">
+      <div class="live-head">
+        <div class="section-title" style="margin:0"><h2>LIVE FEED</h2></div>
+        <div class="live-state"><span id="live-dot" class="dot"></span><span id="live-status">CHECKING STATUS</span></div>
       </div>
-      <div id="live-cta"></div>
-    </section>
-
-    <section id="live-stage" class="live-stage">
-      <div class="panel" style="border-color: var(--live-green);">
-        <div class="panel-head" style="color: var(--live-green);">
-          <span>● LIVE STREAM</span>
-          <span id="live-title" style="flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">ACTIVE BROADCAST</span>
-          <button id="fullscreen-btn" class="btn" type="button" style="padding:4px 10px;font-size:0.7rem;">FULLSCREEN</button>
+      <div class="live-grid">
+        <div>
+          <div class="video-frame" id="video-frame">
+            <div class="offline">Checking the channel…</div>
+          </div>
+          <div class="live-meta">
+            <div id="live-title">Waiting for channel status…</div>
+            <div class="links">
+              <a id="watch-link" href="https://www.youtube.com/@TheBat_Official/live" target="_blank" rel="noopener">WATCH ON YOUTUBE</a>
+            </div>
+          </div>
         </div>
-        <div id="player-container" class="aspect-16-9">
-          <iframe
-            id="live-iframe"
-            allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
-            allowfullscreen="true"
-            webkitallowfullscreen="true"
-            mozallowfullscreen="true"></iframe>
+        <div>
+          <div class="chat-frame" id="chat-frame">
+            <div class="offline">Live chat appears here when the channel is live.</div>
+          </div>
+          <div class="live-meta">
+            <div class="links"><a id="popout-chat" href="https://www.youtube.com/@TheBat_Official/live" target="_blank" rel="noopener">OPEN CHAT</a></div>
+          </div>
         </div>
-      </div>
-
-      <div class="panel chat-box">
-        <div class="panel-head" style="color: var(--cyber-cyan);">
-          <span>LIVE CHAT</span>
-          <a id="popout-chat" href="#" target="_blank" rel="noopener" style="color:var(--text-muted);font-size:0.7rem;">POPOUT ↗</a>
-        </div>
-        <iframe id="chat-iframe"></iframe>
       </div>
     </section>
 
-    <section id="offline-box" class="offline-box">
-      <div style="font-family:var(--font-display);font-size:1.3rem;text-transform:uppercase;color:var(--cyber-cyan);">
-        Stream Offline
+    <section class="archive-section">
+      <div class="section-title">
+        <h2>THE ARCHIVE</h2>
+        <a class="eyebrow" href="https://archive.org/details/SlobbyTaggart" target="_blank" rel="noopener">OPEN INTERNET ARCHIVE ↗</a>
       </div>
-      <p style="color:var(--text-muted);max-width:540px;">
-        Stream is currently offline. Check back when live or browse the archive below.
-      </p>
+      <div id="archive-grid" class="archive-grid">
+        <div class="empty">Loading archived videos…</div>
+      </div>
     </section>
-
-    <h2 style="font-family:var(--font-display);color:var(--cyber-cyan);font-size:1.15rem;text-transform:uppercase;">Archived VODs</h2>
-    <section id="vod-grid" class="vod-grid"></section>
   </main>
 
   <footer>
-    SLOBBY WATCH // @THE_ROT_CHRONICLES
+    SLOBBY WATCH // COMMUNITY ARCHIVE // LIVE STATUS REFRESHES AUTOMATICALLY
   </footer>
 
   <script>
+    const STATUS_URL = './status.json';
     const DEFAULT_ARCHIVE_URL = 'https://archive.org/details/SlobbyTaggart';
+    const DEFAULT_LIVE_URL = 'https://www.youtube.com/@TheBat_Official/live';
+    let currentEmbed = '';
+    let currentChat = '';
+    let lastArchiveSignature = '';
 
-    function esc(v) {
-      return String(v ?? '')
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;');
-    }
-
-    document.getElementById('fullscreen-btn').addEventListener('click', () => {
-      const container = document.getElementById('player-container');
-      if (document.fullscreenElement) {
-        document.exitFullscreen().catch(() => {});
-      } else if (container.requestFullscreen) {
-        container.requestFullscreen().catch(() => {});
-      }
-    });
-
-    async function pollStatus() {
+    function safeHttpUrl(value, fallback) {
       try {
-        const res = await fetch(`./status.json?t=${Date.now()}`, { cache: 'no-store' });
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        const data = await res.json();
+        const url = new URL(value || fallback, window.location.href);
+        return (url.protocol === 'https:' || url.protocol === 'http:') ? url.href : fallback;
+      } catch (_) { return fallback; }
+    }
 
-        const archiveRoot = (data.archive_url && /^https?:\/\//i.test(data.archive_url))
-          ? data.archive_url
-          : DEFAULT_ARCHIVE_URL;
-        document.getElementById('archive-btn').href = archiveRoot;
-
-        const isLive = Boolean(data.is_live);
-        const checkedAt = data.updated_at || 'UNKNOWN';
-        const checkState = data.last_check_status || (isLive ? 'LIVE' : 'OFFLINE');
-
-        document.getElementById('last-checked').textContent = `${checkState} @ ${checkedAt}`;
-        document.getElementById('sync-dot').classList.toggle('live', isLive);
-
-        const banner = document.getElementById('status-banner');
-        const label = document.getElementById('status-label');
-        const headline = document.getElementById('status-headline');
-        const detail = document.getElementById('status-detail');
-        const liveCta = document.getElementById('live-cta');
-        const stage = document.getElementById('live-stage');
-        const offlineBox = document.getElementById('offline-box');
-
-        if (isLive && data.live) {
-          banner.classList.add('is-live');
-          label.textContent = '● LIVE';
-          headline.textContent = data.live.title || 'Channel is LIVE';
-          detail.textContent = `Last checked ${checkedAt} — stream is live.`;
-          stage.classList.add('active');
-          offlineBox.classList.add('hidden');
-
-          document.getElementById('live-title').textContent = data.live.title || 'LIVE';
-          if (data.live.embed_url) {
-            document.getElementById('live-iframe').src = data.live.embed_url;
-          }
-          if (data.live.chat_url) {
-            document.getElementById('chat-iframe').src = data.live.chat_url;
-            document.getElementById('popout-chat').href = data.live.chat_url;
-          }
-          if (data.live.watch_url) {
-            liveCta.innerHTML = `<a class="btn btn-primary" href="${esc(data.live.watch_url)}" target="_blank" rel="noopener">Open Watch Page</a>`;
-          }
-        } else {
-          banner.classList.remove('is-live');
-          label.textContent = 'OFFLINE';
-          headline.textContent = 'Stream Offline';
-          detail.textContent = `Last checked ${checkedAt} — stream offline.`;
-          stage.classList.remove('active');
-          offlineBox.classList.remove('hidden');
-          document.getElementById('live-iframe').src = '';
-          document.getElementById('chat-iframe').src = '';
-          liveCta.innerHTML = '';
+    function setFrame(containerId, src, emptyText, currentValue) {
+      const container = document.getElementById(containerId);
+      if (!src) {
+        if (container.dataset.src !== '') {
+          container.innerHTML = '';
+          const message = document.createElement('div');
+          message.className = 'offline';
+          message.textContent = emptyText;
+          container.appendChild(message);
+          container.dataset.src = '';
         }
+        return '';
+      }
+      if (container.dataset.src !== src) {
+        container.innerHTML = '';
+        const frame = document.createElement('iframe');
+        frame.src = src;
+        frame.title = containerId === 'video-frame' ? 'YouTube live video' : 'YouTube live chat';
+        frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        frame.allowFullscreen = true;
+        frame.referrerPolicy = 'strict-origin-when-cross-origin';
+        container.appendChild(frame);
+        container.dataset.src = src;
+      }
+      return src;
+    }
 
-        const vods = Array.isArray(data.vods) ? data.vods : [];
-        const grid = document.getElementById('vod-grid');
-        if (!vods.length) {
-          grid.innerHTML = '<div class="vod-card"><div class="vod-title">No archived VODs listed yet.</div></div>';
-        } else {
-          grid.innerHTML = vods.map((v) => `
-            <article class="vod-card">
-              <div class="vod-date">${esc(v.date || '')}</div>
-              <div class="vod-title">${esc(v.title || 'Untitled')}</div>
-            </article>
-          `).join('');
-        }
-      } catch (e) {
-        document.getElementById('status-label').textContent = 'OFFLINE';
-        document.getElementById('status-headline').textContent = 'Stream Offline';
-        document.getElementById('status-detail').textContent = e.message;
+    function renderLive(data) {
+      const live = data && data.is_live && data.live;
+      const dot = document.getElementById('live-dot');
+      const status = document.getElementById('live-status');
+      const title = document.getElementById('live-title');
+      const watch = document.getElementById('watch-link');
+      const chatLink = document.getElementById('popout-chat');
+
+      if (live) {
+        dot.classList.add('live');
+        status.textContent = 'LIVE NOW';
+        title.textContent = live.title || 'The Bat is live';
+        const watchUrl = safeHttpUrl(live.watch_url, DEFAULT_LIVE_URL);
+        const embedUrl = safeHttpUrl(live.embed_url, '');
+        const chatUrl = safeHttpUrl(live.chat_url, '');
+        currentEmbed = setFrame('video-frame', embedUrl, 'The live player is unavailable. Use the YouTube link below.', currentEmbed);
+        currentChat = setFrame('chat-frame', chatUrl, 'Live chat is unavailable. Open chat on YouTube.', currentChat);
+        watch.href = watchUrl;
+        chatLink.href = chatUrl || watchUrl;
+      } else {
+        dot.classList.remove('live');
+        status.textContent = 'OFFLINE';
+        title.textContent = 'The channel is not currently live.';
+        currentEmbed = setFrame('video-frame', '', 'No active broadcast right now. Check the archive below for previous streams.', currentEmbed);
+        currentChat = setFrame('chat-frame', '', 'Live chat appears here when the channel is live.', currentChat);
+        watch.href = DEFAULT_LIVE_URL;
+        chatLink.href = DEFAULT_LIVE_URL;
       }
     }
 
-    pollStatus();
-    setInterval(pollStatus, 60000);
+    function renderArchive(data) {
+      const vods = Array.isArray(data && data.vods) ? data.vods : [];
+      const signature = JSON.stringify(vods);
+      if (signature === lastArchiveSignature) return;
+      lastArchiveSignature = signature;
+
+      const grid = document.getElementById('archive-grid');
+      grid.replaceChildren();
+      if (!vods.length) {
+        const empty = document.createElement('div');
+        empty.className = 'empty';
+        empty.textContent = 'No archived videos are listed yet.';
+        grid.appendChild(empty);
+        return;
+      }
+
+      for (const vod of vods) {
+        const card = document.createElement('a');
+        card.className = 'vod-card';
+        const destination = safeHttpUrl(vod.file_url || vod.archive_url, DEFAULT_ARCHIVE_URL);
+        card.href = destination;
+        card.target = '_blank';
+        card.rel = 'noopener';
+        const name = document.createElement('div');
+        name.className = 'vod-title';
+        name.textContent = vod.title || 'Archived video';
+        const date = document.createElement('div');
+        date.className = 'vod-date';
+        date.textContent = vod.date ? String(vod.date) : 'INTERNET ARCHIVE';
+        card.append(name, date);
+        grid.appendChild(card);
+      }
+    }
+
+    async function refreshStatus() {
+      try {
+        const response = await fetch(`${STATUS_URL}?t=${Date.now()}`, { cache: 'no-store' });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const data = await response.json();
+        renderLive(data);
+        renderArchive(data);
+      } catch (error) {
+        document.getElementById('live-status').textContent = 'STATUS UNAVAILABLE';
+        document.getElementById('live-title').textContent = 'Could not refresh status. Try the YouTube channel directly.';
+        document.getElementById('watch-link').href = DEFAULT_LIVE_URL;
+      }
+    }
+
+    refreshStatus();
+    setInterval(refreshStatus, 60000);
   </script>
 </body>
 </html>
