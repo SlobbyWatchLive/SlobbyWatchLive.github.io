@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T19:54:55-05:00",
+  "updated_at": "2026-12-30T02:01:19-05:00",
   "last_check_status": "CHECKED // LIVE",
   "is_live": true,
   "live": {
@@ -11,6 +11,69 @@
     "watch_url": "https://www.youtube.com/watch?v=gNA7-g3NQ0U"
   },
   "vods": [
+    {
+      "title": "live 20261228 230528 wlPkqEp7FFc 1798608691",
+      "video_id": "",
+      "date": "1798612226",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261228_230528_wlPkqEp7FFc_1798608691.mp4"
+    },
+    {
+      "title": "live 20261228 153604 9I4kE8grAQk 1798603969",
+      "video_id": "",
+      "date": "1798608685",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261228_153604_9I4kE8grAQk_1798603969.mp4"
+    },
+    {
+      "title": "Robby Taggart is live",
+      "video_id": "",
+      "date": "1798603960",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/iUghwp5EwUg__Robby%20Taggart%20is%20live.mp4"
+    },
+    {
+      "title": "Robby Taggart is live 1798600376",
+      "video_id": "",
+      "date": "1798601795",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/H_bx0fMhGiQ__Robby%20Taggart%20is%20live_1798600376.mp4"
+    },
+    {
+      "title": "Robby Taggart is live",
+      "video_id": "",
+      "date": "1798600371",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/CjhF98FicrQ__Robby%20Taggart%20is%20live.mp4"
+    },
+    {
+      "title": "Robby Taggart is live 1798593103",
+      "video_id": "",
+      "date": "1798600106",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/9I4kE8grAQk__Robby%20Taggart%20is%20live_1798593103.mp4"
+    },
+    {
+      "title": "Robby Taggart is live 1798592118",
+      "video_id": "",
+      "date": "1798593080",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/-V-AcsazbPI__Robby%20Taggart%20is%20live_1798592118.mp4"
+    },
+    {
+      "title": "Robby Taggart is live",
+      "video_id": "",
+      "date": "1798554785",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/-V-AcsazbPI__Robby%20Taggart%20is%20live.mp4"
+    },
+    {
+      "title": "live 20261228 230528 wlPkqEp7FFc",
+      "video_id": "",
+      "date": "1798553019",
+      "archive_url": "https://archive.org/details/SlobbyTaggart",
+      "file_url": "https://archive.org/download/SlobbyTaggart/live_20261228_230528_wlPkqEp7FFc.mp4"
+    },
     {
       "title": "live 20261228 153604 9I4kE8grAQk 1798542960",
       "video_id": "",
