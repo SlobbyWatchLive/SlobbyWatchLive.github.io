@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-30T14:49:00-05:00",
+  "updated_at": "2026-12-30T17:48:56-05:00",
   "last_check_status": "WAITING FOR BOT CHECK",
   "is_live": false,
   "live": null,
   "archive_url": "https://archive.org/details/SlobbyTaggart",
   "monitor": {
-    "state": "STARTING",
-    "message": "Waiting for SlobbyBot to publish a fresh YouTube and Internet Archive check.",
-    "checked_at": null,
-    "last_successful_youtube_check": null
+    "state": "YOUTUBE ACCESS ERROR",
+    "message": "YouTube check failed. See the log for the exact yt-dlp error.",
+    "checked_at": "2026-12-30T17:48:56-05:00",
+    "last_successful_youtube_check": ""
   },
   "vods": [
     {
