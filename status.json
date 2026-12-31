@@ -1,8 +1,15 @@
 {
-  "updated_at": "2026-12-30T19:15:35-05:00",
-  "last_check_status": "WAITING FOR BOT CHECK",
-  "is_live": false,
-  "live": null,
+  "updated_at": "2026-12-30T19:15:38-05:00",
+  "last_check_status": "CHECKED // LIVE",
+  "is_live": true,
+  "live": {
+    "title": "Robby Taggart is live 2026-12-30 19:15",
+    "platform": "YouTube",
+    "video_id": "2Woi2LW0xnI",
+    "embed_url": "https://www.youtube-nocookie.com/embed/2Woi2LW0xnI?autoplay=1",
+    "chat_url": "https://www.youtube.com/live_chat?v=2Woi2LW0xnI&embed_domain=slobbywatchlive.github.io",
+    "watch_url": "https://www.youtube.com/watch?v=2Woi2LW0xnI"
+  },
   "archive_url": "https://archive.org/details/SlobbyTaggart",
   "monitor": {
     "state": "OK",
