@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T22:36:09-05:00",
+  "updated_at": "2027-01-01T12:35:28-05:00",
   "last_check_status": "CHECKED // LIVE",
   "is_live": true,
   "live": {
@@ -13,9 +13,9 @@
   "archive_url": "https://archive.org/details/SlobbyTaggart",
   "monitor": {
     "state": "OK",
-    "message": "YouTube is reachable; live stream detected.",
-    "checked_at": "2026-12-30T22:35:34-05:00",
-    "last_successful_youtube_check": "2026-12-30T22:35:32-05:00"
+    "message": "YouTube checks are working.",
+    "checked_at": "2027-01-01T12:35:28-05:00",
+    "last_successful_youtube_check": "2027-01-01T12:35:28-05:00"
   },
   "vods": [
     {
