@@ -1,9 +1,9 @@
 {
-  "updated_at": "2027-01-01T23:59:15-05:00",
+  "updated_at": "2027-01-02T00:00:28-05:00",
   "last_check_status": "CHECKED // LIVE",
   "is_live": true,
   "live": {
-    "title": "Robby Taggart is live 2027-01-01 23:59",
+    "title": "Robby Taggart is live 2027-01-02 00:00",
     "platform": "YouTube",
     "video_id": "uMQU6ahV79o",
     "embed_url": "https://www.youtube-nocookie.com/embed/uMQU6ahV79o?autoplay=1",
@@ -14,8 +14,8 @@
   "monitor": {
     "state": "OK",
     "message": "YouTube is reachable; live stream detected.",
-    "checked_at": "2027-01-01T23:58:39-05:00",
-    "last_successful_youtube_check": "2027-01-01T23:58:39-05:00"
+    "checked_at": "2027-01-01T23:59:53-05:00",
+    "last_successful_youtube_check": "2027-01-01T23:59:53-05:00"
   },
   "vods": [
     {
