@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T00:30:08-05:00",
+  "updated_at": "2027-01-02T08:43:20-05:00",
   "last_check_status": "CHECKED // LIVE",
   "is_live": true,
   "live": {
@@ -14,8 +14,8 @@
   "monitor": {
     "state": "YOUTUBE ACCESS ERROR",
     "message": "YouTube check failed. See the log for the exact yt-dlp error.",
-    "checked_at": "2027-01-02T00:30:08-05:00",
-    "last_successful_youtube_check": "2027-01-02T00:29:38-05:00"
+    "checked_at": "2027-01-02T08:43:20-05:00",
+    "last_successful_youtube_check": ""
   },
   "vods": [
     {
